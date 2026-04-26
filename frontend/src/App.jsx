@@ -4,7 +4,6 @@ import HomePage from "./pages/HomePage";
 import QuizPage from "./pages/QuizPage";
 import ResultPage from "./pages/ResultPage";
 import ResultsPage from "./pages/ResultsPage";
-import AdminPage from "./pages/AdminPage";
 
 function App() {
   return (
@@ -14,7 +13,6 @@ function App() {
         <Route path="/quiz/:mode" element={<QuizPage />} />
         <Route path="/result" element={<ResultPage />} />
         <Route path="/results" element={<ResultsPage />} />
-        <Route path="/admin" element={<AdminPage />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>

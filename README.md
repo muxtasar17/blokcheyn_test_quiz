@@ -6,7 +6,7 @@ Responsive WEB quiz platform built with:
 - Database: MongoDB
 - API: REST
 
-It supports 10/25/all test modes, random questions/options, progress saving, dark mode, admin panel, and `.docx` import.
+It supports 10/25/all test modes, random questions/options, progress saving, dark mode, and `.docx`-based test dataset.
 
 ## Project Structure
 
@@ -52,10 +52,10 @@ frontend/
 - LocalStorage:
   - Quiz progress persists if page reloads
   - Last result cache
-- Admin panel:
-  - Add question
-  - Delete question
-  - Import from `.docx`
+- Built-in DOCX workflow:
+  - Analyze questions from `Blockchain_testlar_talabalar.docx`
+  - Generate answer key automatically when key is not provided
+  - Import parsed questions to MongoDB
 - Backend API with centralized error handling
 
 ## MongoDB Schemas
@@ -99,10 +99,8 @@ frontend/
 - `POST /api/result`
 - `GET /api/results?userId=<id>`
 - `POST /api/import-docx` (multipart/form-data, field: `file`)
-- `POST /api/questions` (admin)
-- `DELETE /api/questions/:id` (admin)
 
-## DOCX Import Format
+## DOCX Analyze/Import
 
 Parser expects:
 
@@ -114,11 +112,11 @@ c) Variant C
 d) Variant D
 ```
 
-Optional `answerKey` can be sent in import request as JSON string:
+Optional `answerKey` can be sent as JSON string:
 - Array: `["a","c","b","d"]`
 - Object: `{"1":"a","2":"c","3":"b"}`
 
-If answer key is not provided, default correct option is `a` (index `0`).
+If answer key is not provided, backend uses automatic answer estimation.
 
 ## Local Setup
 
@@ -152,6 +150,24 @@ cd ../frontend && npm install
 ```bash
 cd backend
 npm run seed
+```
+
+## 3.1) Analyze your DOCX and generate answer key
+
+```bash
+cd backend
+npm run analyze:docx
+```
+
+Output files:
+- `backend/data/generated_answer_key.json`
+- `backend/data/parsed_questions.json`
+
+## 3.2) Import your DOCX questions directly into MongoDB
+
+```bash
+cd backend
+npm run import:docx
 ```
 
 ## 4) Start backend
@@ -189,5 +205,5 @@ Set `NODE_ENV=production` and ensure frontend `dist` is available at `frontend/d
 
 ## Notes
 
-- Import your provided file `Blockchain_testlar_talabalar.docx` via **Admin panel**.
-- For private/admin protection in real production, add authentication/authorization (JWT + role checks).
+- `DOCX_SOURCE_PATH` env orqali boshqa `.docx` manzilini berishingiz mumkin.
+- Agar sizda aniq answer key bo'lsa, `ANSWER_KEY_PATH` orqali JSON fayl berib 100% aniq natija olasiz.

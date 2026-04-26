@@ -1,0 +1,2572 @@
+[
+  {
+    "question": "Axborot tizimlarida boshqaruv modeli nimani anglatadi?",
+    "options": [
+      "Faqat ma’lumotlarni saqlash usulini va nazorat qayerda amalga oshirilishini",
+      "Qaror qabul qilish, saqlash va nazorat qayerda amalga oshirilishini",
+      "Dasturlash tilini va nazorat qayerda amalga oshirilishini",
+      "Foydalanuvchi interfeysini va nazorat qayerda amalga oshirilishini"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Markazlashtirilgan tizimning asosiy belgisi qaysi?",
+    "options": [
+      "Ma’lumotlar tugunlar o‘rtasida taqsimlanadi",
+      "Yagona boshqaruv markazi mavjud",
+      "Konsensus mexanizmi ishlatiladi",
+      "Kriptografiya asosiy rol o‘ynaydi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "“Yagona nosozlik nuqtasi” (single point of failure) qaysi tizimga xos?",
+    "options": [
+      "Markazlashtirilmagan tizim",
+      "Blockchain tizimi",
+      "Markazlashtirilgan tizim",
+      "Gibrid tizim"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Markazsiz tizimlarda ishonch nimaga asoslanadi?",
+    "options": [
+      "Markaziy tashkilot va kriptografiyaga",
+      "Foydalanuvchi roziligi va kriptografiyaga",
+      "Algoritmlar va kriptografiyaga",
+      "Administrator qarori va kriptografiyaga"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Peer-to-peer (P2P) arxitektura qaysi tizimga xos?",
+    "options": [
+      "Markazlashtirilgan tizim",
+      "Markazsiz tizim",
+      "Faqat bank tizimi",
+      "Lokal tarmoq"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain texnologiyasi qaysi tushunchaga asoslanadi?",
+    "options": [
+      "Markaziy reyestr",
+      "Taqsimlangan reyestr",
+      "Yopiq ma’lumotlar bazasi",
+      "Mahalliy server"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Blockchain tizimida tranzaksiyalar qanday tasdiqlanadi?",
+    "options": [
+      "Administrator tomonidan",
+      "Markaziy server orqali",
+      "Konsensus mexanizmi orqali",
+      "Foydalanuvchi ruxsati bilan"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Markazsiz tizimlarning qaysi afzalligi eng muhim hisoblanadi?",
+    "options": [
+      "Past tezlik va barqarorlik",
+      "Yagona nazorat va barqarorlik",
+      "Yuqori shaffoflik va barqarorlik",
+      "Oson boshqaruv va barqarorlik"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Blockchain’da ma’lumotlarning ****o‘****zgarmasligi nimani anglatadi?",
+    "options": [
+      "Ma’lumotlar keyinchalik tizimdan o‘chirilishi mumkin",
+      "Tranzaksiyalar tizim ichida butunlay yashiriladi",
+      "Tasdiqlangan ma’lumotni o‘zgartirish juda qiyin",
+      "Ma’lumotlar faqat bitta markaziy serverda saqlanadi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain texnologiyasi qaysi sohada dastlab ****qo‘****llanilgan?",
+    "options": [
+      "Ta’lim",
+      "Sog‘liqni saqlash",
+      "Kriptovalyutalar",
+      "Davlat boshqaruvi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain tizimlarida (xususan Bitcoin ****tarmog‘****ida) asosan qaysi hash algoritmi eng ko‘p qo‘llaniladi?",
+    "options": [
+      "MD5",
+      "SHA-1",
+      "SHA-256",
+      "BLAKE3"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Raqamli imzo yaratish jarayonida foydalanuvchi ****o‘****z xabarini (yoki uning hash qiymatini) qaysi kalit bilan imzolaydi?",
+    "options": [
+      "Ochiq kalit (public key) bilan",
+      "Yopiq kalit (private key) bilan",
+      "Simmetrik kalit bilan",
+      "Administrator kaliti bilan"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Zamonaviy blockchain tizimlarida yuqori xavfsizlikni kichik kalit uzunligida ta’minlash uchun qaysi raqamli imzo algoritmlari ishlatiladi?",
+    "options": [
+      "MD5 yoki SHA-1",
+      "RSA va EdDSA",
+      "ECDSA va EdDSA",
+      "Faqat DSA"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Proof-of-Work nima asosida ishlaydi?",
+    "options": [
+      "Token miqdoriga asoslanadi",
+      "Matematik masala yechish",
+      "Ovoz berishga asoslanadi",
+      "Smart kontraktga asoslanadit"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "PoS da blokni kim yaratadi?",
+    "options": [
+      "Miner",
+      "Validator",
+      "Admin",
+      "Server"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "PoW qaysi tarmoqda birinchi ishlatilgan?",
+    "options": [
+      "Ethereum",
+      "Bitcoin",
+      "Solana",
+      "Tron"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "PoS ning asosiy afzalligi nima?",
+    "options": [
+      "Energiya tejamkorlik",
+      "Sekin ishlash",
+      "Qimmat qurilmalar",
+      "Markazlashuv"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Mining nima?",
+    "options": [
+      "Token sotish",
+      "Blok yaratish jarayoni",
+      "Pul yechish",
+      "Hisoblashni to‘xtatish"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "PoW da xavfsizlik nimaga ****bog‘****liq?",
+    "options": [
+      "hisoblash quvvatiga",
+      "Internet tezligiga",
+      "Token narxiga",
+      "Serverga"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "PoS da validator nima ****qo‘****yadi?",
+    "options": [
+      "CPU",
+      "GPU",
+      "Token",
+      "Server"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "PoS tizimida ****noto‘****g‘ri blok yaratilsa nima bo‘ladi?",
+    "options": [
+      "Mukofot beriladi",
+      "Jarima yo‘q",
+      "Stake yo‘qotiladi",
+      "Tarmoq to‘xtaydi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Qaysi biri energiya tejamkor?",
+    "options": [
+      "PoW",
+      "PoS",
+      "PoA",
+      "DPoS"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "51% hujum qaysi tizimda qiyinroq?",
+    "options": [
+      "PoW",
+      "PoS",
+      "Ikkala bir xil",
+      "Hech qaysisi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ethereum hozir qaysi konsensusga ****o‘****tgan?",
+    "options": [
+      "PoW",
+      "PoS",
+      "PoA",
+      "DPoS"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "PoS da tanlov qanday amalga oshadi?",
+    "options": [
+      "Stake va tasodif asosida tanlanadi",
+      "Admin orqali tizimda tanlanadi",
+      "Server orqali tizimda tanlanadi",
+      "Internet tezligiga qarab tanlanadi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain nima?",
+    "options": [
+      "Markaziy serverli ma’lumotlar bazasi",
+      "Markazsiz taqsimlangan reyestr",
+      "Faqat kriptovalyuta dasturi",
+      "Internet tarmog‘ining turi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Blockchain arxitekturasi nechta asosiy qatlamdan iborat?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Data layer nima uchun javobgar?",
+    "options": [
+      "Foydalanuvchi interfeysi va hash qilish",
+      "Ma’lumotlarni saqlash va hash qilish",
+      "Internetga ulanish va hash qilish",
+      "Dizayn va hash qilish"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Peer-to-peer (P2P) tarmoq nimani anglatadi?",
+    "options": [
+      "Barcha tugunlar markaziy serverga ulanadi",
+      "Tugunlar to‘g‘ridan-to‘g‘ri bog‘lanadi",
+      "Faqat server ishlaydi",
+      "Internet yo‘q"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Full node vazifasi nima?",
+    "options": [
+      "Faqat blok headerni saqlash",
+      "Blockchainning to‘liq nusxasini saqlash",
+      "Faqat foydalanuvchi interfeysini ko‘rsatish",
+      "Internetni boshqarish"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Light node qanday ishlaydi?",
+    "options": [
+      "To‘liq blockchainni saqlaydi",
+      "Faqat blok headerlarini saqlaydi",
+      "Mining qiladi",
+      "Blok yaratadi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Miner tugunining vazifasi nima?",
+    "options": [
+      "Dizayn qilish",
+      "Yangi blok yaratish",
+      "Faqat saqlash",
+      "Faqat tekshirish"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Block header tarkibiga qaysi element kiradi?",
+    "options": [
+      "Video fayl",
+      "Previous hash",
+      "Audio signal",
+      "Email"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Merkle root nimani bildiradi?",
+    "options": [
+      "Blok ichidagi vaqt tamg‘asini bildiradi",
+      "Barcha tranzaksiyalarning umumiy hashini",
+      "Tarmoqdagi tugunlar sonini bildirib beradi",
+      "Blok yaratuvchi manzilini bildirib beradi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Hash funksiyaning asosiy xususiyati nima?",
+    "options": [
+      "Orqaga qaytarish imkonini beradi",
+      "O‘zgarmas uzunlikdagi natija beradi",
+      "Internet tezligini oshirib beradi",
+      "Ma’lumotni butunlay yo‘q qilib beradi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Proof of Work nimaga asoslanadi?",
+    "options": [
+      "Token egaligiga",
+      "Hisoblash quvvatiga",
+      "Internet tezligiga",
+      "Foydalanuvchi soniga"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Proof of Stake nimaga asoslanadi?",
+    "options": [
+      "Hisoblash quvvatiga",
+      "Token egaligiga",
+      "Internet tezligiga",
+      "Serverga"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain xavfsizligi nimaga asoslanadi?",
+    "options": [
+      "Tarmoq tugunlari o‘zaro nazoratiga asoslanadi",
+      "Kriptografiya va konsensusga",
+      "Bloklar zanjiri ketma-ketligiga asoslanadi",
+      "Ma’lumotlar doimiy tekshiruviga asoslanadi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "51% hujum nimani anglatadi?",
+    "options": [
+      "Tarmoqning bir qismini boshqarish",
+      "Tarmoqning yarmidan ko‘pini nazorat qilish",
+      "Markaziy serverni yoqa qo'yish",
+      "Administrator ruxsatining bo'yliqligi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain qaysi sohada ****qo‘****llanilmaydi?",
+    "options": [
+      "Moliyaviy tizimlar",
+      "Ta’lim",
+      "Sog‘liqni saqlash",
+      "Hech qaysinisida"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ethereum ****tarmog‘****i qachon rasmiy ravishda ishga tushirilgan?",
+    "options": [
+      "2008-yilda",
+      "2013-yilda",
+      "2015-yilda",
+      "2018-yilda"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ethereum blokcheynini kim taklif qilgan?",
+    "options": [
+      "Satoshi Nakamoto",
+      "Vitalik Buterin",
+      "Ilon Mask",
+      "Mark Sukerberg"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Smart kontraktlarni bajaradigan virtual hisoblash muhiti nima?",
+    "options": [
+      "EVM",
+      "CPU",
+      "DApp",
+      "Node"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ethereumda tranzaksiya va hisoblash uchun ****to‘****lov qanday ataladi?",
+    "options": [
+      "Hash",
+      "Token",
+      "Gas",
+      "Blok"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheynda avtomatik ravishda bajariladigan dasturiy kod nima?",
+    "options": [
+      "Tranzaksiya",
+      "Smart kontrakt",
+      "DApp",
+      "Gas"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Smart kontraktlar yozish uchun maxsus qaysi til ishlatiladi?",
+    "options": [
+      "Solidity",
+      "Python",
+      "Java",
+      "C++"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Solidity kodi kompilyatsiyadan ****so‘****ng nimaga aylanadi?",
+    "options": [
+      "Hash qiymatga",
+      "Tranzaksiyaga",
+      "Bytecodega",
+      "DAppga"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Smart kontrakt blokcheynga joylangach, uni ****o‘****zgartirish mumkinmi?",
+    "options": [
+      "Yo‘q, mumkin emas",
+      "Ha, xohlagan payt",
+      "Faqat admin o‘zgartiradi",
+      "Ha, to‘lov evaziga"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Hash funksiyasining \"bir tomonlama\" (one-way) xususiyati nima?",
+    "options": [
+      "Har doim bir xil natija beradi",
+      "Asl ma'lumotni tiklab bo'lmaydi",
+      "Katta tezlikda ishlaydi",
+      "Xatoni to'g'rilaydi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ochiq kalit (public key) kimlarga ma'lum bo'ladi?",
+    "options": [
+      "Faqat tarmoq boshqaruviga",
+      "Shaxsiy foydalanuvchining holatiga",
+      "Barcha tarmoq ishtirokchilariga",
+      "To'lash miqdoriga qarab belgilangan"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Smart kontrakt vositachisiz ishlashi mumkinmi?",
+    "options": [
+      "Yo'q, bank tasdiqlashi kerak",
+      "Yo'q, admin kerak",
+      "Ha, avtomatik ishlaydi",
+      "Faqat oflayn rejimda ishlaydi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain tarmog'idagi har bir kompyuter nima deb ataladi?",
+    "options": [
+      "Server",
+      "Router",
+      "Node",
+      "Switch"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "ERC-1155 standarti qanday tokenlar uchun?",
+    "options": [
+      "Faqat NFT tokenlar uchun ishlatiladi",
+      "Faqat oddiy tokenlar uchun ishlatiladi",
+      "Ham NFT ham oddiy tokenlarga ishlatiladi",
+      "Stablecoin tokenlar uchun ishlatiladi"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "Bitta raqamli pulni (tranzaksiyani) ikki marta sarflashga urinish qanday ataladi?",
+    "options": [
+      "Sybil hujumi",
+      "Phishing",
+      "Double-spending",
+      "Eclipse hujumi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Internetga ulanmagan xavfsiz hamyon nima deb ataladi?",
+    "options": [
+      "Web hamyon",
+      "Birja hamyoni",
+      "Sovuq hamyon",
+      "DApp hamyon"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "PoS (Proof of Stake) da tasdiqlovchi qanday ataladi?",
+    "options": [
+      "Miner",
+      "Koder",
+      "Validator",
+      "Xaker"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Markazsiz moliya tizimi qisqacha qanday ataladi?",
+    "options": [
+      "CeFi",
+      "NFT",
+      "DeFi",
+      "DAO"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Tranzaksiya qaysi xotirada tasdiqlanishni kutib turadi?",
+    "options": [
+      "Doimiy xotirada",
+      "Blokning o'zida",
+      "Mempool",
+      "Arxivda"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "DPoS (Delegated Proof of Stake) dagi \"D\" harfi nimani anglatadi?",
+    "options": [
+      "Decentralized (Markazsiz)",
+      "Digital (Raqamli)",
+      "Delegated (Vakil qilingan)",
+      "Distributed (Taqsimlangan)"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Ethereum Virtual Machine (EVM) asosan qanday vazifani bajaradi?",
+    "options": [
+      "Yangi tanga zarb qilish vazifasini bajaradi",
+      "Parollarni xavfsiz saqlash vazifasini bajaradi",
+      "Smart kontraktlarni bajarish vazifasini bajaradi",
+      "Tarmoqni uzib qo‘yish vazifasini bajaradi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ethereum tarmog'ida \"gas\" to'lovi asosan qanday valyutada to'lanadi?",
+    "options": [
+      "Bitcoin (BTC)",
+      "Fiat pul (Dollar)",
+      "Ether (ETH)",
+      "NFT bilan"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Boshqa shaxsga o'tkazib bo'lmaydigan, egasiga bog'langan token nima?",
+    "options": [
+      "ERC-20",
+      "DeFi token",
+      "SBT",
+      "Stablecoin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Barcha tranzaksiyalarning umumiy hashi (Merkle root) qayerda saqlanadi?",
+    "options": [
+      "DApp interfeysida",
+      "Foydalanuvchi hamyonida",
+      "Blok sarlavhasida",
+      "Oddiy ma'lumotlar bazasida"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Markazsiz ilovalar qanday qisqartma bilan ataladi?",
+    "options": [
+      "DeFi",
+      "DApps",
+      "NFT",
+      "EVM"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Solidity sintaksisi asosan qaysi tillarga o‘xshaydi?",
+    "options": [
+      "HTML va CSS",
+      "JavaScript va C++",
+      "PHP va Ruby",
+      "Faqat Java"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Tranzaksiya asosan nimani uzatadi?",
+    "options": [
+      "Xabarlarni",
+      "Qiymatni",
+      "Parollarni",
+      "Kodlarni"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Tranzaksiyani tarmoqda kim tekshiradi?",
+    "options": [
+      "Adminlar",
+      "Dasturchilar",
+      "Nodelar",
+      "Serverlar"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Tranzaksiya ****to‘****lovi qanday ataladi?",
+    "options": [
+      "Soliq",
+      "Gas (fee)",
+      "Jarima",
+      "Keshbek"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Tranzaksiya haqiqiyligini nima tasdiqlaydi?",
+    "options": [
+      "IP manzil",
+      "SMS kod",
+      "Raqamli imzo",
+      "Pasport ID"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Tasdiqlangan tranzaksiya qayerga yoziladi?",
+    "options": [
+      "Serverga",
+      "Blokka",
+      "Arxivga",
+      "Bulutga"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokda tasdiqlangan tranzaksiyani o'zgartirib bo'ladimi?",
+    "options": [
+      "Yo'q, o'zgarmas",
+      "Ha, admin orqali",
+      "Ha, pul to'lab",
+      "Ha, istalgan vaqt"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Tranzaksiya yana nimani ishga tushirishi mumkin?",
+    "options": [
+      "Antivirusni",
+      "Operatsion tizimni",
+      "Smart-kontraktni",
+      "Markaziy serverni"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Yangi blok qanday mexanizm orqali yaratiladi?",
+    "options": [
+      "Tasodifiy",
+      "Konsensus",
+      "Ovoz berish",
+      "Qur’a tashlash"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Tasdiqlanishini kutayotgan tranzaksiya qayerda turadi?",
+    "options": [
+      "Arxivda",
+      "Zanjirda",
+      "Vaqtinchalik xotirada",
+      "O'chirilganlarda"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheyn tranzaksiyalarining asosiy xususiyati nima?",
+    "options": [
+      "Yashirinlik",
+      "Markazlashuv",
+      "Shaffoflik",
+      "Cheklovlar"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "51% hujumida nima nazorat qilinadi?",
+    "options": [
+      "Foydalanuvchilar soni ustidan to‘liq nazorat qilinadi",
+      "Tarmoqni umumiy hisoblash quvvati yarmidan ortig'i",
+      "Smart kontrakt kodi ustidan to‘liq nazorat qilinadi",
+      "Bloklar hajmi ustidan to‘liq nazorat qilinadi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "The DAO hujumida qaysi zaiflik istismar qilindi?",
+    "options": [
+      "51% hujumi",
+      "Sybil hujumi",
+      "Reentrancy zaiflik",
+      "DDoS hujumi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Sybil hujumida hujumchi nima yaratadi?",
+    "options": [
+      "Yangi kriptovalyuta va tugunlar",
+      "Ko'p sonli soxta identifikatorlar va tugunlar",
+      "Soxta smart kontraktlar va tugunlar yaratadi",
+      "Yangi blokcheyn tarmoqlari va tugunlar yaratadi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Eclipse hujumining maqsadi nima?",
+    "options": [
+      "Tarmoq bandwidthini to‘liq to‘sib qo‘yishni maqsad qiladi",
+      "Alohida tugunni soxta tugunlar bilan o'rab izolyatsiya qilish",
+      "Smart kontrakt balansini to‘liq bo‘shatishni maqsad qiladi",
+      "Blok hajmini oshirish"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Hardware wallet qanday ishlaydi?",
+    "options": [
+      "Kalitlarni doimiy ravishda bulut serverlarda saqlab boradi",
+      "Kalitlarni internetdan uzilgan alohida qurilmada saqlaydi",
+      "litlarni foydalanuvchiga e-mail orqali yuborib turadi",
+      "Kalitlarni oddiy brauzer xotirasida saqlab boradi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Multi-signature (multisig) nimani ta'minlaydi?",
+    "options": [
+      "Tranzaksiyani tezroq amalga oshirish imkonini beradi",
+      "Bir nechta kalit bilan tranzaksiyani tasdiqlash talabi",
+      "Foydalanuvchilar uchun to‘liq anonimlikni ta’minlab beradi",
+      "Bloklarni tezroq yaratish imkoniyatini tizimda ta’minlaydi"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "Integer overflow zaiflik qanday hujumga olib keladi?",
+    "options": [
+      "Tarmoq sekinlashadi va ishlash samaradorligi pasayib ketadi",
+      "Hujumchi kichik raqam bilan katta son hosil qilib aktivlarni oladi",
+      "Bloklar o‘chib ketadi va zanjir ishlashi buzilib qoladi",
+      "Konsensus buziladi va tizim ishlashi izdan chiqib ketadi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheyn xavfsizligida qaysi kriptografik tushuncha asosiy rol o'ynaydi?",
+    "options": [
+      "QL so‘rovlar orqali ma’lumotlarni boshqarish amalga oshiriladi",
+      "Hash funksiya va raqamli imzo orqali ma’lumotlar himoya qilinadi",
+      "HTML kodi orqali tizim interfeysi va sahifalar yaratiladi",
+      "IP manzil orqali foydalanuvchilarni aniqlash amalga oshiriladi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Double-spending muammosi nima?",
+    "options": [
+      "Ikkita blok bir vaqtda yaratilishi",
+      "Bir xil raqamli aktivni ikki marta sarflash",
+      "Ikkita foydalanuvchi bir tranzaksiyani imzolashi",
+      "Ikkita tarmoq birlashishi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Post-kvant kriptografiyasi nima uchun zarur?",
+    "options": [
+      "Joriy kriptografiyani yanada murakkab qilish orqali tarmog'ni to'xtatish",
+      "Kvant kompyuterlar joriy kriptografiyani buzish xavfiga qarshi himoyalash",
+      "Blokcheyn tugunlarining hisoblash quvvatini 100 marta oshirish va tezlash",
+      "Smart kontraktlarda yangi xavfsizlik darajalarini kiritish va qo'llash zarur"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "NFT nima degan ma'noni anglatadi?",
+    "options": [
+      "New Financial Technology",
+      "Non-Fungible Token",
+      "Network File Transfer",
+      "Numeric Funding Token"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "ERC-721 standarti nima uchun ishlatiladi?",
+    "options": [
+      "Stabil koinlarni yaratish hamda soliq hisoboti tizimi uchun",
+      "Noyob tokenlar (NFT) uchun birinchi Ethereum standarti",
+      "Banklararo protokollar va markaziy moliya xizmati tizimi",
+      "Tarmoqlararo ma'lumot uzatish protokoli sifatida ishlashi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Minting jarayoni nima?",
+    "options": [
+      "NFT ni blokcheynda yaratish jarayoni",
+      "Kripto tangalarni mayning qilish usuli",
+      "Hisobga kirish va avtorizatsiya qilish",
+      "To'lovlarni jarima sababli to'xtatishga"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "IPFS nima maqsadda qo'llaniladi?",
+    "options": [
+      "Blokcheyn tarmog'ining ishlash tezligini oshirish",
+      "Markazlashtirilmagan fayl saqlash tizimi sifatida",
+      "Markaziy konsensusni ta'minlash uchun xizmat qiladi",
+      "NFT aktivlarining narxini belgilashdagi amaliyotlar"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "ERC-1155 ning ERC-721 dan asosiy afzalligi nima?",
+    "options": [
+      "Faqatgina noyob san'at asarlari hamda NFT aktivlarini saqlash usuli",
+      "Bitta kontrakt ichida fungible va non-fungible tokenlarni boshqarish",
+      "Markazlashgan birjalar uchun mo'ljallangan maxsus ayirboshlash tizimi",
+      "Tranzaksiyalar tezligini oshiruvchi yangi avlod tarmoq protokollari"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Royalty mexanizmi NFT da nima vazifani bajaradi?",
+    "options": [
+      "Tarmoqdagi gaz to'lovlarini avtomatik tarzda taqsimlash tizimi",
+      "Har keyingi savdoda dastlabki muallifga avtomatik foiz beradi",
+      "NFT aktivlarini xavfsiz saqlash hamda ularni himoya qilish usuli",
+      "Tranzaksiya vaqtini va uning ustuvorlik darajasini belgilash"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Soulbound Token (SBT) ning asosiy xususiyati nima?",
+    "options": [
+      "Foydalanuvchi hamyonidagi mablag'larni ko'paytirish tizimi",
+      "Boshqa manzilga o'tkazib bo'lmasligi — egasiga bog'liqlik",
+      "Tarmoqdagi faollik uchun har kuni avtomatik beriladigan daromad",
+      "Tizim xavfsizligini oshirish uchun haftalik yangilanishlar o'tkazish"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "OpenSea qanday platforma hisoblanadi?",
+    "options": [
+      "Raqamli pullarning asosiy tarmog'i turlari",
+      "Dunyoning eng yirik NFT bozor platformasi",
+      "Markaziy banklarning moliyaviy vositachiligi",
+      "Kriptovalyuta savdosining universal tizimi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Wash trading NFT bozorida nimani anglatadi?",
+    "options": [
+      "NFT nomini o'zgartirish hamda nusxa ko'chirish amali",
+      "O'z-o'ziga sotish orqali sun'iy savdo hajmini oshirish",
+      "Vaqtinchalik savdo jarayonida firibgarlik qilish usuli",
+      "Manzil o'tkazmalarida tizimli xatoliklarni yuzaga keltirish"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Dynamic NFT (dNFT) nima?",
+    "options": [
+      "Faqatgina bir marta xarid qilinadigan va boshqa hech qachon sotilmaydigan aktiv",
+      "Ma'lum shartlar yoki vaqt o'tishi bilan xususiyatlarini o'zgartira oladigan NFT",
+      "Kunlik yangilanishlarni amalga oshirish orqali tarmoq xavfsizligini ta'minlash",
+      "Bir vaqtning o'zida ko'plab egalarga ega bo'lish imkonini beruvchi raqamli mulk"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "DApps ****so‘****zi nimani anglatadi?",
+    "options": [
+      "Digital Access Programs",
+      "Decentralized Applications",
+      "Distributed Accounting Protocols",
+      "Data Application Systems"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "DAppsning asosiy xususiyati qaysi?",
+    "options": [
+      "Markaziy serverga to‘liq bog‘liqlik",
+      "Markazlashmagan ishlash",
+      "Faqat oflayn rejim",
+      "Faqat bitta foydalanuvchi uchun"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "DAppsda asosiy biznes mantiq odatda qayerda joylashadi?",
+    "options": [
+      "Smart kontraktlarda",
+      "Matn muharririda",
+      "Elektron pochta serverida",
+      "Operatsion tizimda"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Quyidagilardan qaysi biri DApps misoli hisoblanadi?",
+    "options": [
+      "Microsoft Word",
+      "Uniswap",
+      "Paint",
+      "File Explorer"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "DeFi atamasi nimani bildiradi?",
+    "options": [
+      "Decentralized Finance",
+      "Data File Integration",
+      "Digital Frontend Interface",
+      "Distributed File Index"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "DAppsning muhim afzalliklaridan biri qaysi?",
+    "options": [
+      "Reklamani ko‘paytiradi",
+      "Shaffoflikni oshiradi",
+      "Internetni talab qilmaydi",
+      "Barcha ma’lumotni yashiradi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "DAppsda tranzaksiyalar qayerda qayd etiladi?",
+    "options": [
+      "Qog‘oz daftarda",
+      "Blockchain’da",
+      "Brauzer xotirasida",
+      "Faqat telefonda"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Quyidagilardan qaysi biri DApps komponenti emas?",
+    "options": [
+      "Frontend",
+      "Smart kontrakt",
+      "Blockchain",
+      "Printer"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "NFT odatda nimaga ****bog‘****liq?",
+    "options": [
+      "Raqamli egallik va noyob aktivlar",
+      "Internet tezligi o'lchoviga",
+      "Fayl tartiblash usulining",
+      "Kompyuter ishchi xotirasiga"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "DAppsning kamchiliklaridan biri qaysi?",
+    "options": [
+      "Juda yuqori shaffoflik xizmatini berishi",
+      "Tranzaksiya tezligi past bo‘lishi mumkin",
+      "Foydalanuvchiga aktiv boshqaruvini berish",
+      "Ochiq kodli va xavfsizlik darajasi yuqori"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "DAO nimani anglatadi?",
+    "options": [
+      "Decentralized Autonomous Organization",
+      "Digitalized Asset Operation Management",
+      "Distributed Access Office Coordination",
+      "Decentralized Application Object System"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Smart kontraktlarni tekshirish nega muhim?",
+    "options": [
+      "Uzun yozilish sababiga",
+      "Xatolar katta yo‘qotish keltirishi mumkin",
+      "Kodning ishlamay qolishiga",
+      "Bezak va dekoratsiya uchun"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain atamasi nimani anglatadi?",
+    "options": [
+      "Ma’lumotlar zanjiri",
+      "Dasturiy platforma",
+      "Taqsimlangan reyestr",
+      "Internet protokoli"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Blockchain tizimida blok nimani saqlaydi?",
+    "options": [
+      "Tranzaksiyalar yozuvi",
+      "Shaxsiy rasm fayllari",
+      "Video fayllar",
+      "Maxfiy audio yozuvlar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Bloklar ****o‘****zaro qanday bog‘lanadi?",
+    "options": [
+      "IP manzil bilan",
+      "Hash qiymatlar orqali",
+      "URL manzil orqali",
+      "Fayl nomi orqali"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Birinchi blok qanday ataladi?",
+    "options": [
+      "Start blok",
+      "Master blok",
+      "Genesis blok",
+      "Primary blok"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain tizimi qaysi xususiyat bilan mashhur?",
+    "options": [
+      "Tez ishlash",
+      "Rangli interfeys",
+      "Oddiy dizayn",
+      "Shaffoflik"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "Blockchain tizimi qaysi muammoni hal qiladi?",
+    "options": [
+      "Ishonch muammosi",
+      "Internet tezligi",
+      "Grafik interfeys",
+      "Fayl o‘lchami"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Bitcoin qachon ishga tushirilgan?",
+    "options": [
+      "2001",
+      "2005",
+      "2009",
+      "2012"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain ma’lumotlari qayerda saqlanadi?",
+    "options": [
+      "Markaziy serverda",
+      "Bulut serverda",
+      "Faqat foydalanuvchida",
+      "Tarmoq tugunlarida"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain tizimida tugun nima?",
+    "options": [
+      "Oddiy foydalanuvchi",
+      "Tarmoq ishtirokchisi",
+      "Markaziy bir server",
+      "Alohida veb sahifa"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain texnologiyasi qaysi sohada ishlatiladi?",
+    "options": [
+      "Faqat bankda",
+      "Faqat o‘yinda",
+      "Turli sohalarda",
+      "Faqat ta’limda"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Blockchain ma’lumotlari qayerda saqlanadi?",
+    "options": [
+      "Tarmoq tugunlarida",
+      "Markaziy serverda",
+      "Bulut serverda",
+      "Faqat foydalanuvchida"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain tizimida tugun nima?",
+    "options": [
+      "Oddiy foydalanuvchi",
+      "Markaziy bir server",
+      "Alohida veb sahifa",
+      "Tarmoq ishtirokchisi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain texnologiyasi qaysi sohada ishlatiladi?",
+    "options": [
+      "Faqat bankda",
+      "Faqat o‘yinda",
+      "Faqat ta’limda",
+      "Turli sohalarda"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "Markazlashtirilgan tizimda boshqaruv qayerda?",
+    "options": [
+      "Bir nechta tugunda",
+      "Yagona markazda",
+      "Har bir foydalanuvchi",
+      "Tarmoqda taqsimlangan"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "Markazsiz tizimning asosiy xususiyati?",
+    "options": [
+      "Yagona server mavjud",
+      "Internet talab qilmaydi",
+      "Boshqaruv taqsimlangan",
+      "Faqat lokal ishlaydi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Single Point of Failure nimani bildiradi?",
+    "options": [
+      "Bir nuqtali nosozlik",
+      "Tez ishlash",
+      "Tarmoq tezligi",
+      "Server hajmi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain qaysi turga kiradi?",
+    "options": [
+      "Markazsiz",
+      "Markazlashgan",
+      "Lokal",
+      "Offline"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Peer-to-peer model nimani anglatadi?",
+    "options": [
+      "Serverga bog‘liq",
+      "Faqat admin ishlaydi",
+      "Teng huquqli tugunlar",
+      "Faqat markaz ishlaydi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Kriptografiya nima?",
+    "options": [
+      "Grafik dizayn",
+      "Video ishlash",
+      "Audio yozish",
+      "Ma’lumot himoyasi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Hash funksiyasi nima?",
+    "options": [
+      "Oddiy matnli tarjimasi",
+      "Ma’lumot kodlash turi",
+      "Doimiy uzunlikli qiymat",
+      "Faylni saqlash uslubi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "SHA-256 nimaga misol?",
+    "options": [
+      "Protokol turi",
+      "Hash algoritm",
+      "Server tizimi",
+      "Brauzer nomi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Hash funksiyaning xususiyati?",
+    "options": [
+      "Qaytariladigan",
+      "Bir tomonlama",
+      "Rangli",
+      "Oddiy"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Avalanche effect nimani bildiradi?",
+    "options": [
+      "Kichik o‘zgarish katta natija",
+      "Tizimning ishchi tezligi",
+      "Internetning uzilish holatiga",
+      "Serverni qiyinlashtirish"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Konsensus nima?",
+    "options": [
+      "Tarmoq tezligi",
+      "Kelishuv mexanizmi",
+      "Server ishlashi",
+      "Grafik tizim"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "PoW nimaga asoslangan?",
+    "options": [
+      "Token miqdori",
+      "Internet tezligi",
+      "Server hajmi",
+      "Hisoblash quvvati"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "PoS nimaga asoslangan?",
+    "options": [
+      "Token ulushi",
+      "Hisoblash",
+      "Server tezligi",
+      "Internet"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "PoW kamchiligi nima?",
+    "options": [
+      "Tez ishlash tizimi",
+      "Arzon tranzaksiya",
+      "Oddiy boshqaruvchi",
+      "Energiya sarfi katta"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Smart kontrakt nima?",
+    "options": [
+      "Har soddiy shartnoma yozish",
+      "Avtomatik kodli shartnoma",
+      "Kompyuter faylida saqlangan",
+      "Video yoki rasmli habar"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ethereum kim yaratgan?",
+    "options": [
+      "Satoshi Nakamoto",
+      "Bill Gates vaxob",
+      "Vitalik Buterin",
+      "Stiv Jobs xodimi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Solidity nima?",
+    "options": [
+      "Dasturlash tili",
+      "Kompyuter tarmog'i turi",
+      "Markaziy server xizmati",
+      "Qattiq disk fayli turlari"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "NFT nima?",
+    "options": [
+      "Oddiy token",
+      "Noyob aktiv",
+      "Server",
+      "Dastur"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Web3 nima?",
+    "options": [
+      "Markazsiz internet",
+      "Internet 1 tarmog‘i",
+      "Serverli boshqaruv",
+      "Fayllar to‘plami"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "51% attack nimani bildiradi?",
+    "options": [
+      "Internet muammo tizimi",
+      "Fayl o‘chishi jarayoni",
+      "Tarmoq nazorati hujumi",
+      "Server ishlashi holati"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Hyperledger nima?",
+    "options": [
+      "Enterprise blockchain",
+      "Raqamli pul valyutasi",
+      "O'yin va entertainment vositasi",
+      "Veb sayt yaratish platfomasi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "DAO nima?",
+    "options": [
+      "Tijorat kompaniyasi tuzilishi",
+      "Markazsiz tashkilot",
+      "Markaziy boshqaruv xizmati",
+      "Qayta ishlaydigan dastur"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Tizim turlari ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Markaziy server orqali boshqaruv qilinadi",
+      "Ma’lumotlar taqsimlangan holda saqlanadi",
+      "Faqatgina lokal tarmoq doirasida ishlaydi",
+      "Faqat bitta foydalanuvchi foydalanishi uchun"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Kriptografiya ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Ma'lumotlarni o'chirish usullari to'plami",
+      "Faqat parollarni saqlash texnologiyasi",
+      "Ma'lumotlar xavfsizligini ta'minlash fani",
+      "Simmetrik shifrlashda kalit ishlatilmaydi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Hash funksiyalar ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Xesh-koddan ma’lumotni tiklash oson",
+      "Kirish o‘zgarishi xeshni butkul o‘zgartiradi",
+      "Ixtiyoriy uzunlikdagi natija qaytaradi",
+      "Faqat sonli ma'lumotlar bilan ishlaydi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Konsensus algoritmlari ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Markaziy serverning yakka tartibdagi qarori tizimi",
+      "Tarmoq tezligini oshirish uchun qo'llaniladigan usul",
+      "Faqat foydalanuvchilarni ro'yxatdan o'tkazish",
+      "Tugunlar o'rtasida kelishuvga erishish mexanizmi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Arxitektura ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Har bir blokda oldingisining xeshi bor",
+      "Barcha so'rovlar bitta serverga boradi",
+      "Faqat apparat vositalari yig'indisi",
+      "Ma'lumotlar faqat bitta joyda saqlanadi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Tranzaksiyalar ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Faqatgina pul o'tkazish operatsiyasi turi",
+      "Istalganda bekor qilinadigan oddiy jarayon",
+      "Ma'lumotlar bazasining holat o'zgarishi",
+      "Faqatgina oflayn rejimdagi bajariladigan amallar"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Smart kontraktlar ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Notarial tasdiqlangan qog'oz shartnoma",
+      "Avtomatik bajariluvchi dastur kodi",
+      "Faqat bank xodimlari nazoratidagi kod",
+      "Inson aralashuvi shart bo'lgan bitim"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Ethereum ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Faqat kriptovalyuta o'tkazish tarmog'i",
+      "Markazlashgan kompaniya boshqaruvidagi tizim",
+      "Faqat bitta davlatda ishlaydigan platforma",
+      "DApp va smart kontraktlar platformasi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "NFT ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Nusxalanishi mumkin bo'lgan raqamli fayl",
+      "Bo'laklarga bo'lib sotiladigan valyuta",
+      "Takrorlanmas, noyob raqamli aktiv",
+      "Faqat oddiy matnli ma'lumot"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "DApp ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Blokcheynda ishlovchi ochiq kodli ilova",
+      "Markaziy serverga bog'liq oddiy dastur",
+      "Faqat mobil qurilmalarda ishlaydigan o'yin",
+      "Faqat internet bo'lmaganda ishlovchi ilova"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Web3 ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Markazlashgan boshqaruv xizmatlarining to'plami",
+      "Faqat ko'rish uchun mo'ljallangan veb",
+      "Ma'lumotlar faqat bitta markaziy serverda saqlanadi",
+      "Markazlashmagan, blokcheyn asosidagi internet"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Xavfsizlik ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Ma'lumotlar butunligi va maxfiyligi himoyasi",
+      "Faqat parollarni avtomatik o'zgartirish",
+      "Tizimga hamma kirishini ta'minlash",
+      "Ma'lumotlarni ochiq tarmoqda saqlash"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Enterprise blockchain ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Butun dunyo uchun ochiq tarmoq",
+      "Tashkilotlar uchun yopiq blokcheyn tizimi",
+      "Hech qanday boshqaruvsiz ishlaydigan baza",
+      "Faqat anonim to'lovlar uchun mo'ljallangan"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "DeFi va tokenlar ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Markaziy banklar nazoratidagi pul",
+      "Faqat naqd pullarni almashtirish tizimi",
+      "Vositachilarsiz ishlovchi moliya xizmatlari",
+      "Faqat qog'ozli aksiyalarning elektron nusxasi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blockchain asoslari ****bo‘****yicha quyidagi ta’riflardan qaysi biri to‘g‘ri?",
+    "options": [
+      "Tahrirlash mumkin bo'lgan oddiy jadval",
+      "Faqat bitta kompyuterda turuvchi fayl",
+      "Ma'lumotlarni markaziy serverda saqlash",
+      "O'zgarmas, taqsimlangan ma'lumotlar zanjiri"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "Blokcheyn tizimida \"zanjir\" tushunchasi texnik jihatdan nimani anglatadi?",
+    "options": [
+      "Bloklarning oddiygina birin-ketin tizilishi",
+      "Tarmoq ishtirokchilari ro'yxatining shakllanishi",
+      "Bloklarning xesh-qiymatlar orqali bog‘lanishi",
+      "Ma'lumotlar bazasining nusxalanish jarayoni"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Blokcheynda ma’lumotni ****o‘****zgartirish nima uchun deyarli imkonsiz?",
+    "options": [
+      "Bir blok o‘zgarsa, undan keyingi barcha bloklar xeshi buziladi",
+      "Maxsus parollangan tizim orqali ma'lumotlar qayta ishlanadi",
+      "Tizim administratoriga ruxsat berilmaganligi sababli shunday",
+      "Internet tezligi pastligi sababli o'zgartirish imkonsiz bo'ladi"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "Blokcheynning \"shaffoflik\" xususiyati qaysi javobda ****to‘****g‘ri ta’riflangan?",
+    "options": [
+      "Har bir foydalanuvchining shaxsiy ma’lumotlari ochiqligi",
+      "Tizim kodini hamma o‘zgartira olishi",
+      "Barcha tranzaksiyalar tarixini istalgan kishi ko‘ra olishi",
+      "Blokcheynning faqat ochiq internetda ishlashi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Taqsimlangan reyestr texnologiyasi (DLT) va oddiy ma’lumotlar bazasi ****o‘****rtasidagi asosiy farq nima?",
+    "options": [
+      "DLT faqatgina matnli ma'lumotlarni saqlash uchun mo'ljallangan",
+      "DLTda yagona markaz yo‘q, nusxalar barcha tugunlarda bir xil",
+      "Oddiy bazalar kiberhujumlardan har doim xavfsizroq hisoblanadi",
+      "DLTda eski ma’lumotlarni tahrirlash va o‘chirish ancha osonroq"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Mayning jarayonida kompyuterlar asosiy qaysi ishni bajaradi?",
+    "options": [
+      "Video fayllarni turli xil formatlarga o‘tkazadi",
+      "Foydalanuvchi parollarini maxfiy joyda saqlaydi",
+      "Reklama bannerlarini foydalanuvchiga ko‘rsatadi",
+      "Murakkab matematik masalani yechib, xesh topadi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheynda tranzaksiyalar qachon yakunlangan va qaytarilmas hisoblanadi?",
+    "options": [
+      "Foydalanuvchi \"yuborish\" tugmasini ekranda bir marta bosganda",
+      "Tranzaksiya blokga kiritilib, tarmoq tomonidan tasdiqlanganda",
+      "Hamyonda mavjud bo‘lgan umumiy balans miqdori kamayganida",
+      "Kompyuter yoki mobil qurilma tizimdan butkul o‘chirilganida"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Tasdiqlash ulushi (Proof of Stake) usulida blok yaratish huquqi kimga beriladi?",
+    "options": [
+      "Eng tezkor va kuchli hisoblash kompyuteri ega bo‘lgan shaxsga",
+      "Eng ko‘p internet trafigi sarflayotgan barcha foydalanuvchiga",
+      "Tizimda eng ko‘p tanga (ulush) saqlayotgan ishtirokchiga",
+      "Tizimda birinchi bo‘lib ro‘yxatdan o‘tgan biron bir kishiga"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheyn tizimlarida \"51 foiz hujumi\" nima bilan ****bog‘****liq?",
+    "options": [
+      "Saytning 51 foiz foydalanuvchilari paroli o‘g‘irlanishi holati bilan",
+      "Internet tezligining to‘satdan 51 foizga tushib ketishi jarayoni bilan",
+      "Tarmoq boshqaruv quvvatining yarmidan ko‘pi bir qo‘lda to‘planishi",
+      "Blok hajmining kutilmaganda 51 foizga qisqarishi natijasida yuzaga keladi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Aqlli shartnomalar (Smart contracts) an’anaviy shartnomalardan nima bilan farq qiladi?",
+    "options": [
+      "Ularni faqat maxsus ruxsatnomaga ega bo'lgan malakali advokatlar yozadi",
+      "Shartlar bajarilishi inson aralashuvisiz, dastur kodi orqali amalga oshadi",
+      "Ular faqat qog‘oz ko‘rinishida bo‘ladi va muhr bilan tasdiqlanishi shart",
+      "Ularni istalgan vaqtda tomonlarning xohishiga ko'ra bekor qilish mumkin"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Markazlashmagan ilovalar (DApps) qayerda ishlaydi?",
+    "options": [
+      "Faqat bitta markaziy server bazasida",
+      "Blokcheyn tarmog‘i va tugunlarida",
+      "Faqat foydalanuvchining telefon xotirasida",
+      "Google va Apple kompaniyasi serverida"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Blokcheyndagi \"xesh\" funksiyasining asosiy vazifasi nima?",
+    "options": [
+      "Ma’lumotni arxivlash va uning hajmini sezilarli darajada kichraytirish",
+      "Har qanday ma’lumotni o‘ziga xos noyob raqamli belgiga aylantirish",
+      "Ma’lumotni tushunarsiz bo'lgan boshqa bir dasturlash tiliga tarjima qilish",
+      "Internet orqali ma’lumotlarni uzatishning umumiy tezligini oshirib berish"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheynning \"kengayuvchanlik\" (scalability) muammosi nimani anglatadi?",
+    "options": [
+      "Bloklarning rangini yoki ularning tashqi ko‘rinishini o‘zgartirish jarayoni",
+      "Tarmoqdagi foydalanuvchilar, tranzaksiya soni ortganda tezlikni pasayishi",
+      "Yangi kriptovalyuta hamyonini yaratishning o‘ta darajadagi qiyinligi",
+      "Kompyuter asosiy xotirasining tranzaksiyalar uchun yetishmasligi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheyn tizimida \"tugun\" (node) deganda nima tushuniladi?",
+    "options": [
+      "Faqatgina tizim asoschisi bo'lgan shaxsning shaxsiy ishchi kompyuteri",
+      "Tarmoqqa ulangan va uning qoidalarini bajaruvchi har bir kompyuter",
+      "Bloklar orasidagi bo‘shliqni to'ldirish uchun ishlatiladigan vosita",
+      "Tranzaksiya amalga oshiriladigan vaqtning umumiy davomiyligi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheyn xavfsizligida kriptografiyaning ****o‘****rni qanday?",
+    "options": [
+      "U tizimning tashqi interfeysini bezash va chiroyli qilish uchun xizmat qiladi",
+      "U faqat foydalanuvchilar ismini yashiradi va ularning manzillarini berkitadi",
+      "U ma’lumotlar butunligi va muallifligini matematik tasdiqlaydi",
+      "U internet tezligini boshqaradi va tarmoq trafigini bir joyga jamlab beradi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Raqamli imzo blokcheynda nima uchun ****qo‘****llaniladi?",
+    "options": [
+      "Foydalanuvchining qog‘ozdagi haqiqiy imzosini skanerlash va saqlash uchun",
+      "Tranzaksiya aynan hamyon egasi tomonidan yuborilganini isbotlash uchun",
+      "Blokni foydalanuvchi interfeysida chiroyli va tushunarli ko‘rsatish uchun",
+      "Tizimga kirish va chiqish vaqtini aniq qilib belgilab qo‘yish maqsadida"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Markazlashgan tizimlarning (masalan, banklar) eng katta kamchiligi nima?",
+    "options": [
+      "Ularning haddan tashqari juda tez va samarali ishlash xususiyati",
+      "Yagona nosozlik nuqtasi (markaz buzilsa, butun tizim to‘xtaydi)",
+      "Foydalanuvchilar sonining boshqa tizimlarga qaraganda kamligi",
+      "Ma’lumotlarning tarmoqdagi hamma foydalanuvchilar uchun ochiqligi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheynda \"konsensus mexanizmi\" nima?",
+    "options": [
+      "Foydalanuvchilarning o‘zaro ijtimoiy tarmoqdagi suhbati jarayoni",
+      "Tarmoqdagi barcha tugunlarning yagona holat bo‘yicha kelishuvi",
+      "Tizimning kutilmagan yangi versiyasini avtomatik yuklab olishi",
+      "Maynerlarning har oyda bajarilgan ish uchun oladigan maoshi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Xususiy (Private) blokcheynlar asosan kimlar uchun ****mo‘****ljallangan?",
+    "options": [
+      "Oddiy internet foydalanuvchilarining kundalik ehtiyojlarini qondirish uchun",
+      "Faqatgina turli xil murakkab o‘yinlarni ishlab chiquvchi dasturchilar uchun",
+      "Ma’lumotlarini faqat ichki tarmoqda saqlamoqchi bo‘lgan tashkilotlar uchun",
+      "Hech kimga mo‘ljallanmagan va amaliyotda deyarli umuman ishlatilmaydi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheynda \"gaz\" (gas) tushunchasi nima uchun kiritilgan?",
+    "options": [
+      "Ishlab turgan kompyuter tizimini texnik jihatdan sovitish jarayonini boshqarish uchun",
+      "Hisoblash amallari va tarmoq resurslaridan foydalanganlik uchun haq to‘lashga",
+      "Foydalanuvchining tarmoqdagi umumiy reytingi va obro'sini aniq qilib ko‘rsatishga",
+      "Bloklar orasidagi mavjud bo‘lgan masofani matematik usulda o‘lchashga xizmat qiladi"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "Blokcheyn texnologiyasi logistika sohasida qanday foyda berishi mumkin?",
+    "options": [
+      "Haydovchilarning kunlik sog‘lig‘ini masofadan turib doimiy nazorat qilish",
+      "Avtomobil harakatlanish tezligini sun'iy ravishda maksimal darajaga oshirish",
+      "Mahsulotning ishlab chiqaruvchidan xaridorgaча yo‘lini shaffof kuzatish",
+      "Yuk mashinalari uchun sarflanadigan yoqilg‘i miqdorini sezilarli darajada tejash"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Token va tanga (coin) ****o‘****rtasidagi farq nima?",
+    "options": [
+      "Tanga har doim faqat qog‘oz ko‘rinishida bo‘ladi va uni qo‘l bilan ushlash mumkin",
+      "Token har doim tangaga qaraganda bozorda ancha qimmatroq va foydaliroq bo‘ladi",
+      "Tanga o‘z shaxsiy blokcheyniga ega, token esa boshqa blokcheyn ustida ishlaydi",
+      "Ularning o‘zaro texnik jihatdan ham, iqtisodiy jihatdan ham hech qanday farqi yo‘q"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Markazlashmagan moliya (DeFi) tizimlarining maqsadi nima?",
+    "options": [
+      "Banklarning yillik sof foydasini maksimal darajada oshirish",
+      "Bank kabi vositachilarsiz moliyaviy xizmatlarni taqdim etish",
+      "Naqd pullarni faqat elektron hamyonlar ko‘rinishiga ko‘chirish",
+      "Faqatgina davlatlararo o‘zaro yirik hisob-kitoblarni o‘tkazish"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheyn tizimida \"vaqt muhri\" (timestamp) nima vazifani bajaradi?",
+    "options": [
+      "Ma’lumot aynan qaysi vaqtda blokga kiritilganini tasdiqlaydi",
+      "Kelajakdagi tranzaksiyalarni oldindan rejalashtirish uchun",
+      "Kompyuterning ichki soatini tarmoqqa qarab to‘g‘rilab beradi",
+      "Blokning amal qilish muddatini avtomatik tarzda tugatadi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Peer-to-peer (P2P) ****tarmog‘****ining asosiy printsipi nimadan iborat?",
+    "options": [
+      "Ma’lumotlar faqat bitta markaziy va kuchli server orqali o‘tadi",
+      "Foydalanuvchilar o‘zaro bir-birini shaxsan tanishi shart bo‘ladi",
+      "Ishtirokchilar o‘zaro to‘g‘ridan-to‘g‘ri ma’lumot almashadi",
+      "Butun bir tarmoqni faqat bitta mas'ul odam boshqarib boradi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Blokcheynda \"Genezis blok\" nima uchun muhim?",
+    "options": [
+      "U tarmoqdagi eng katta xotira hajmini egallovchi blokdir",
+      "U zanjirdagi barcha keyingi bloklar uchun asos bo‘lgan eng birinchi blok",
+      "U faqat tizimdagi texnik xatolarni tuzatish uchun kerakdir",
+      "U har kuni ma'lum bir vaqtda yangilanib turadigan blokdir"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "SHA-256 algoritmi xesh yaratishda qanday xususiyatga ega?",
+    "options": [
+      "Xesh orqali asl matnni qayta tiklash juda oson jarayondir",
+      "Birgina nuqta o‘zgarsa ham, butunlay boshqacha xesh hosil bo‘ladi",
+      "U faqatgina rasmlarni kodlash va ularni saqlash uchun xizmat qiladi",
+      "Xeshning uzunligi matn uzunligiga qarab o‘zgaradi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheyn texnologiyasi saylov tizimida ****qo‘****llanilsa, qanday muammo hal bo‘ladi?",
+    "options": [
+      "Saylov jarayoniga har safar ko‘proq odam kelishini ta'minlaydi",
+      "Ovozlar natijasini soxtalashtirish yoki o‘zgartirish imkoniyati yo‘qoladi",
+      "Saylov o‘tkazish jarayoni bir necha oy davomida to‘xtovsiz kechadi",
+      "Nomzodlar sonining bir necha barobarga ko‘payishiga olib keladi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheynda \"orakul\" (oracle) tushunchasi nima uchun kerak?",
+    "options": [
+      "Kelajakdagi kriptovalyuta narxlarini bashorat qilish uchun",
+      "Real dunyodagi ma’lumotlarni aqlli shartnomaga yetkazish uchun",
+      "Tizimdagi barcha xatolarni avtomatik ravishda tuzatib borish uchun",
+      "Foydalanuvchilarga qanday sarmoya qilish bo‘yicha maslahat berishga"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "\"Noyob raqamli aktiv\" (NFT) oddiy kriptovalyutadan nima bilan farq qiladi?",
+    "options": [
+      "Uni mayda qismlarga bo‘lib ishlatish imkoniyati mavjud emas",
+      "U faqatgina davlat oltin zaxirasi bilan to‘liq ta’minlangan",
+      "Har biri betakror va bir-biriga almashtirib bo‘lmas hisoblanadi",
+      "U faqat banklararo xalqaro o‘tkazmalar uchun maxsus ishlatiladi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheyn tizimini ****to‘****liq o‘chirib tashlash uchun nima qilish kerak?",
+    "options": [
+      "Faqatgina tarmoqning asosiy serverini o‘chirib qo‘yish kifoyadir",
+      "Dunyo bo‘ylab tarqalgan barcha tugunlarni bir vaqtda yo‘q qilish",
+      "Internet tarmog‘ini bir soatga butunlay o‘chirib turish kifoya qiladi",
+      "Tizimning umumiy parolini tezlik bilan o‘zgartirib qo‘yish kerak"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Blokcheyn ****tarmog‘****ida \"tasdiqlovchi\" (validator) vazifasi nimadan iborat?",
+    "options": [
+      "Yangi foydalanuvchilarni tizimda ro‘yxatdan o‘tkazish bilan band bo'ladi",
+      "Tranzaksiyalarni tekshirish va ularni yangi blokga kiritishni tasdiqlash",
+      "Tizimdagi har qanday texnik xatolarni qo‘lda birma-bir tuzatib chiqadi",
+      "Kriptovalyutalarning kundalik bozordagi almashinuv kursini belgilaydi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheynda \"****o‘****zgarmaslik\" (immutability) tushunchasi qanday ta’minlanadi?",
+    "options": [
+      "Ma’lumotlarni bir necha marta takroran nusxalash amali orqali",
+      "Markaziy serverni juda murakkab parol bilan himoyalash orqali",
+      "Har bir blokda oldingi blokning xesh-qiymati saqlanishi orqali",
+      "Ma’lumotlarni faqatgina o‘qish mumkin bo'lgan rejimga o‘tkazish"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"Aqlli shartnoma\" (smart contract) qaysi holatda ****o‘****z-o‘zidan ishga tushadi?",
+    "options": [
+      "Foydalanuvchi unga qo‘ng‘iroq qilib faollashtirgan taqdirda",
+      "Markaziy bank tomonidan rasmiy ruxsat berilgani aniqlansa",
+      "Kodda belgilangan barcha shartlar to‘liq bajarilgan holatda",
+      "Faqatgina bir sutka vaqt o‘tganidan keyin avtomatik tarzda"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Blokcheyn tizimida \"tranzaksiya ****to‘****lovi\" (komissiya) kimga beriladi?",
+    "options": [
+      "Davlatning maxsus soliq qo‘mitasining hisob raqamiga o'tkaziladi",
+      "Foydalanuvchi ishlatayotgan internet provayderining hisobiga tushadi",
+      "Hech kimga berilmaydi, u tizimda shunchaki yo‘q bo‘lib ketadi",
+      "Blokni yaratgan va tarmoqni qo‘llab-quvvatlagan tugun egalariga"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Markazlashmagan (decentralized) boshqaruvning asosiy ustunligi nimada?",
+    "options": [
+      "Qarorlar juda tez qabul qilinadi",
+      "Tizim bitta shaxs yoki guruh irodasiga bo‘ysunmaydi",
+      "Tizimni boshqarish uchun internet talab qilinmaydi",
+      "Barcha foydalanuvchilar bir xil miqdorda pulga ega bo‘ladi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Blokcheyn arxitekturasida \"Merkle daraxti\" (Merkle tree) nima uchun xizmat qiladi?",
+    "options": [
+      "Bloklarni tizimda chiroyli va tartibli joylashtirish uchun",
+      "Foydalanuvchilarning ism va shariflarini kodlab saqlash uchun",
+      "Tizimning elektr energiyasi sarfini kamaytirishga yordam beradi",
+      "Blok ichidagi ko‘p tranzaksiyalarni tez va xavfsiz tekshirishga"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Qaysi holatda blokcheyn ****tarmog‘****ida \"vilka\" (fork) yoki tarmoq bo‘linishi yuz beradi?",
+    "options": [
+      "shtirokchilar soni tarmoqda keskin ravishda kamayib ketganida",
+      "Protokol o‘zgarganda va hamma bunga birdek rozi bo‘lmaganida",
+      "Internet kabeli jismonan uzilib qolgan holatlar yuzaga kelsa",
+      "Kompyuterning operativ xotirasi ma'lumotlar bilan to‘lib qolsa"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"Muzlatilgan hamyon\" yoki \"sovuq saqlash\" (cold storage) nima uchun eng xavfsiz hisoblanadi?",
+    "options": [
+      "Chunki u maxsus past haroratli muzlatkichda uzoq saqlanadi",
+      "Chunki uni faqatgina davlat hukumati maxsus ruxsat bilan ochadi",
+      "Chunki u faqat foydalanuvchi barmoq izi bilan ishlaydigan qurilmadir",
+      "Chunki u internetga ulanmagan va tashqi hujumlardan himoyalangan"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheyn tizimida \"shaxsiy kalit\" (private key) ****yo‘****qolsa nima bo‘ladi?",
+    "options": [
+      "Tizim ma’muriyatiga rasmiy murojaat qilib kalit qayta tiklanadi",
+      "Yangi kalit foydalanuvchi uchun tizimda avtomatik ravishda yaratiladi",
+      "Kalitni internetdagi ochiq ma'lumotlar bazasidan yuklab olsa bo'ladi",
+      "Hamyondagi mablag‘larga kirish imkoniyati butunlay yo‘qoladi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"Ochiq blokcheyn\" (Public Blockchain) bilan \"Yopiq blokcheyn\" (Private) ****o‘****rtasidagi farq nima?",
+    "options": [
+      "Ochiq blokcheynga hamma ulanishi mumkin, yopiqqa faqat ruxsat bilan",
+      "Ochiq blokcheynda tranzaksiyalar pullik, yopiq tizimlarda esa bepul",
+      "Yopiq blokcheyn har doim ochiq blokcheynga qaraganda tezroq ishlaydi",
+      "Ochiq blokcheynlar faqatgina mobil qurilmalar uchun mo‘ljallangandir"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Blokcheyn tizimlarida \"ikki karra sarflash\" (double spending) muammosi qanday hal qilinadi?",
+    "options": [
+      "Markaziy banklarning doimiy nazorati va tartibga solish amali orqali",
+      "Barcha tranzaksiyalar umumiy reyestrda qayta tekshirilishi orqali",
+      "Foydalanuvchilarning pasport ma’lumotlarini olish orqali",
+      "Har bir foydalanuvchiga faqat bitta tranzaksiya qilishga ruxsat berish orqali"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "\"Taqsimlangan reyestr\" tushunchasi nimani anglatadi?",
+    "options": [
+      "Barcha ma’lumotlarni faqat bitta markaziy serverda jamlab saqlashni",
+      "Ma’lumotlarni qismlarga bo‘lib turli xil shaharlarda alohida saqlashni",
+      "Faqat elektron pochta xizmati orqali ma’lumotlarni o'zaro almashishni",
+      "Ma’lumot nusxalari dunyo bo‘ylab minglab kompyuterlarda bo‘lishini"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Blokcheyn texnologiyasi mualliflik huquqini himoya qilishda qanday yordam beradi?",
+    "options": [
+      "Faylni kompyuterda nusxalashni dasturiy darajada taqiqlab qo‘yadi",
+      "Faylni ma'lum vaqt o'tgandan so'ng avtomatik tarzda o‘chirib tashlaydi",
+      "Asarning yaratilgan vaqti va muallifini o‘zgarmas tarzda qayd etadi",
+      "Muallifga har kuni ish haqi to‘laydi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "\"Konsensus\" tushunchasining ****lug‘****aviy va texnik ma’nosi nima?",
+    "options": [
+      "Umumiy kelishuvga erishish",
+      "Buyruq berish",
+      "Ma’lumotni yashirish",
+      "Tizimni qayta yuklash"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheynda \"xesh-qiymat\" uzunligi nimaga ****bog‘****liq?",
+    "options": [
+      "Kiritilgan ma’lumotning hajmi qanchalik katta yoki kichikligiga",
+      "Tarmoqdagi faol ishtirokchilar va tugunlarning umumiy soniga",
+      "Amaldagi xeshlash algoritmining (masalan, SHA-256) qoidasiga",
+      "Kompyuterning operativ xotirasi va markaziy protsessor kuchig"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Raqamli aktivlarni \"tokenlashtirish\" nima degani?",
+    "options": [
+      "Ularni rasmga tushirib internet tarmog‘idagi saytlarga qo‘yib chiqish",
+      "Aktivlarni sotuvdan va foydalanishdan butunlay olib tashlash jarayoni",
+      "Aktivlarga maxsus elektron shtrix-kodlar yopishtirib chiqish amali",
+      "Real mulkni (uy, oltin) blokcheyndagi raqamli birlik shakliga o‘tkazish"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "Blokcheyn tizimida \"tranzaksiyalar zaxirasi\" (mempool) nima?",
+    "options": [
+      "Tizimdan o‘chirilgan barcha eski tranzaksiyalar yig'ilgan arxiv",
+      "Blokga kirishdan oldin tasdiqlashni kutib turgan tranzaksiyalar",
+      "Foydalanuvchilarning jamg‘armalari",
+      "Tizimda sodir bo'lgan barcha texnik xatolar va kamchiliklar ro‘yxati"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Markazlashmagan moliya (DeFi) ilovalarida qarz olish qanday amalga oshadi?",
+    "options": [
+      "Shaxsni tasdiqlovchi hujjat (pasport) berish orqali",
+      "Markaziy bank yoki boshqa bir moliya muassasasi kafolati orqali",
+      "Boshqa bir raqamli aktivni garovga qo‘yish orqali",
+      "Faqatgina tanish-bilishlar va ishonchli hamkorlar o'rtasida bo'ladi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Blokcheyn texnologiyasi qaysi jihati bilan an’anaviy xavfsizlik tizimlaridan ustun?",
+    "options": [
+      "Ma’lumotlarni bir nuqtadan turib buzib yoki o‘chirib bo‘lmaydi",
+      "Unda hech qanday parollar va kodlar ishlatilmaslik xususiyati",
+      "U har qanday virusni avtomatik ravishda yo‘q qilib tashlay olishi",
+      "U internet tarmog‘i bo‘lmagan taqdirda ham to‘liq ishlayverishi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheynning \"shaffofligi\" (transparency) korrupsiyaga qarshi qanday kurashadi?",
+    "options": [
+      "Qog‘oz puldagi barcha barmoq izlarini aniqlash imkoniyati orqali",
+      "Shubhali shaxslarni darhol aniqlab, avtomatik qamoqqa olish orqali",
+      "Milliy valyutaning rangini va dizaynini har yili o‘zgartirish orqali",
+      "Davlat xarajatlari va pul o‘tkazmalarini hamma ko‘ra oladigan qiladi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "\"Genezis blok\"da odatda qanday ma’lumot ****bo‘****ladi?",
+    "options": [
+      "Kelajakda sodir bo'ladigan barcha tranzaksiyalarning to‘liq ro‘yxati",
+      "Tizim asoschisi yozgan maxsus xabar yoki tarmoqning ilk parametrlari",
+      "Foydalanuvchilarning shaxsiy telefon raqamlari va uy manzillari ro'yxati",
+      "Tizimning umumiy bozor narxi va uning iqtisodiy o'sish ko'rsatkichlari"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Blokcheyn tizimida \"tugun\" (node) ****bo‘****lish uchun nima talab etiladi?",
+    "options": [
+      "Maxsus davlat litsenziyasini yoki ruxsatnomasini olish talab etiladi",
+      "Faqatgina yuqori lavozimda ishlaydigan mutaxassis bo'lishi shartdir",
+      "Tegishli dasturiy ta’minotni o‘rnatish va umumiy tarmoqqa ulanish",
+      "Kamida 10 yillik ish tajribasiga ega bo'lgan dasturchi bo'lish kerak"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheyndagi \"tasdiqlash vaqti\" nimaga ****bog‘****liq?",
+    "options": [
+      "Tranzaksiya amalga oshirayotgan foydalanuvchining yoshiga va jinsiga",
+      "Foydalanuvchi foydalanayotgan kompyuter monitorining umumiy o‘lchamiga",
+      "Tranzaksiya qilinayotgan pulning miqdori va uning valyuta turiga bog'liq",
+      "Tarmoqdagi yuklama va o‘rnatilgan blok yaratish tezligiga"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "\"Smart kontrakt\" kodi qayerda saqlanadi va bajariladi?",
+    "options": [
+      "Foydalanuvchining shaxsiy kompyuteridagi qattiq diskining ichida",
+      "Google Cloud yoki Amazon kabi bulutli xizmat ko'rsatuvchi serverlarda",
+      "Blokcheyn tarmog‘idagi har bir mustaqil ishlovchi tugunlarda",
+      "Telegram botlari yoki boshqa messenjerlarning ichki xotira qismida"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheynda \"xavfsizlik va tezlik\" ****o‘****rtasidagi bog‘liqlik qanday?",
+    "options": [
+      "Tarmoq xavfsizligi oshsa, tranzaksiyalar tezligi odatda pasayadi",
+      "Tezlik oshsa, tarmoq xavfsizligi darajasi odatda ko'tarilib boradi",
+      "Ular bir-biriga texnik jihatdan ham, mantiqan ham mutlaqo bog‘liq emas",
+      "Faqat pullik tarmoqlarda ikkalasi ham yuqori bo‘ladi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Taqsimlangan tizimlarda \"yagona haqiqat manbai\" (Single Source of Truth) nima?",
+    "options": [
+      "Ma'lumotlarni markaziy serverda arxivlashning eng samarali uslubini",
+      "Foydalanuvchilar o'rtasida pul o'tkazishning maksimal rekord tezligini",
+      "Ko‘pchilik tugunlar tomonidan tasdiqlangan va zanjirga yozilgan reyestr",
+      "Blokcheyn interfeysini har bir foydalanuvchiga moslashtirish jarayonini"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheyn texnologiyasi tibbiyotda qanday ****qo‘****llanilishi mumkin?",
+    "options": [
+      "Bemor tarixini xavfsiz va o‘zgarmas saqlashda",
+      "Kasalliklarni masofadan davolashda ishlatishda",
+      "Dori narxini sun’iy ravishda pasaytirishda",
+      "Shifokor ish vaqtini avtomatik kuzatishda"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"Tranzaksiya identifikatori\" (TXID) nima uchun kerak?",
+    "options": [
+      "Foydalanuvchining shaxsiy ma’lumotlarini aniqlash uchun ishlatiladi",
+      "Muayyan tranzaksiyani blokcheyn ichidan qidirib topish va holatini tekshirish uchun",
+      "Kriptovalyutani naqd pulga aylantirish jarayonida qo‘llanadigan kod hisoblanadi",
+      "Elektron hamyonni vaqtincha bloklash va cheklash uchun ishlatiladigan identifikator hisoblanadi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Blokcheyn ishlashi uchun zarur ****bo‘****lgan uchta asosiy ustun qaysi?",
+    "options": [
+      "Internet, kompyuter, elektr ta’minoti",
+      "Kriptografiya, taqsimlangan tarmoq, konsensus",
+      "Bank, mijoz, shartnoma hujjati",
+      "Dasturlash tili, server, ma’lumotlar bazasi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Blokcheynda \"gaz narxi\" (gas price) oshishi nimani anglatadi?",
+    "options": [
+      "Tizimning texnik jihatdan butunlay buzilganini va xavfsizlik darajasi tushganini",
+      "Kriptovalyuta narxining jahon birjalarida keskin ravishda tushib ketgan holatini",
+      "Yangi bloklar yaratish jarayoni tarmoqda vaqtincha butkul to‘xtab qolganligini",
+      "Tarmoqda navbat ko‘payganini va tranzaksiyani tezroq o‘tkazish qimmatligini"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Kriptografiyada \"tuz\" (salt) qo'shish usuli nima uchun qo'llaniladi?",
+    "options": [
+      "Xesh-funksiya ishlashini ma'lum darajada tezlashtirish va optimallash uchun",
+      "Bir xil parollarning xesh-qiymatlari har xil chiqishini ta'minlash uchun",
+      "Ma'lumotni shifrlashda ishlatiladigan kalitni sezilarli qisqartirish uchun",
+      "Tizimda yuzaga kelgan xatolar ro'yxatini qayta tiklash va tahlil qilish uchun"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"Vizantiya generallari muammosi\" (BFT) blokcheynda qaysi holatni tushuntiradi?",
+    "options": [
+      "Ma'lumotlarni markaziy serverda uzoq muddatli xavfsiz arxivlash va saqlash uslubini",
+      "Foydalanuvchilar o'rtasida amalga oshiriladigan pul o'tkazishning eng yuqori tezligini",
+      "Tarmoqdagi ayrim ishtirokchilar yolg'on ma'lumot berganda ham kelishuvga erishishni",
+      "Blokcheyn interfeysini har bir foydalanuvchining shaxsiy xohishiga moslashtirishni"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "Smart-kontraktlarda \"tashqi chaqiruv\" (External call) xavfi nimada?",
+    "options": [
+      "Smart-kontrakt umumiy hajmining texnik jihatdan juda kattalashib ketishi natijasida",
+      "Tizimning faqatgina bitta markaziy serverga bog'lanib qolishi va ishlashdan to'xtashida",
+      "Ishlatilayotgan dasturlash tilining o'ta murakkabligi sababli xatolar yuzaga kelishida",
+      "Kontraktning boshqa shubhali kontraktlar bilan aloqasi orqali pullar o'g'irlanishida"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Web3 olamida \"markazsiz saqlash\" (IPFS) qanday ishlaydi?",
+    "options": [
+      "Ma'lumotlarni faqat bitta markaziy va xavfsiz kompyuterda saqlash orqali faoliyat yuritadi",
+      "Ma'lumotga manzili emas, uning ichidagi kontentning xesh-qiymati orqali murojaat qilinadi",
+      "Ma'lumotlarni faqatgina Google va Amazon kabi yirik serverlariga bo'lib chiqish yo'li bilan",
+      "Ma'lumotni faqatgina oddiy matn ko'rinishida va shaxsiy hamyon ichida saqlash orqali bo'ladi"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "\"Delegatlangan ulush tasdig'i\" (DPoS) algoritmi qanday xususiyatga ega?",
+    "options": [
+      "Har bir ishtirokchi juda murakkab bo'lgan matematik masalani yechishi shart",
+      "Tizimni har doim faqat eng ko'p pul tikkan bitta boy kishi boshqarib boradi",
+      "Foydalanuvchilar blok yaratuvchi vakillarni ovoz berish orqali saylashadi",
+      "Bloklar tarmoqda har doim tasodifiy ravishda o'z-o'zidan o'chib turadi doim"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Simmetrik va asimmetrik shifrlashning asosiy farqi nimada?",
+    "options": [
+      "Simmetrikda faqat raqamlar, asimmetrikda esa faqatgina harflar ishlatilishi shart",
+      "Simmetrik shifrlash faqatgina internetga ulanmagan oflayn rejimda ishlay oladi",
+      "Asimmetrik shifrlashda faqat bitta umumiy maxfiy kalitdan foydalaniladi har doim",
+      "Simmetrikda bitta kalit, asimmetrikda esa o'zaro bog'liq ikkita kalit ishlatiladi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Smart-kontrakt kodi blokcheynga yuklangandan so'ng nima sodir bo'ladi?",
+    "options": [
+      "Dasturchi uni har kuni majburiy tarzda yangilab turishi shartdir",
+      "Uni tahrirlash imkonsiz bo'ladi va u mustaqil ishlay boshlaydi",
+      "Kontrakt tizimda faqatgina rasmiy ish vaqtida faol holatda bo'ladi",
+      "Uni faqatgina butun tizim egasi istagan paytda o'chirib tashlaydi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Web3 hamyonlaridagi \"tiklash frazasi\" (Seed phrase) aslida nima?",
+    "options": [
+      "Foydalanuvchining tizimga kirishdagi shaxsiy login va paroli",
+      "Tarmoqning umumiy xavfsizligini ta'minlovchi maxsus kod turi",
+      "Shaxsiy kalitni generatsiya qiluvchi so'zlar ketma-ketligi",
+      "Hamyonning blokcheyn tarmog'idagi barchaga ochiq manzili bu"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"Zero-Knowledge Proof\" (Nol bilimli isbotlash) texnologiyasi maqsadi nima?",
+    "options": [
+      "Ma'lumotlarni hamma foydalanuvchilar uchun mutlaqo ochiq qilish",
+      "Tizimda yuzaga kelgan barcha xatolarni avtomatik tarzda tuzatish",
+      "Ma'lumotning o'zini ko'rsatmasdan, uning to'g'riligini isbotlash",
+      "Kompyuter tizimining umumiy xotirasini butkul nolga tushirish"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Smart-kontraktlardagi \"gaz limiti\" (Gas Limit) oshib ketsa nima bo'ladi?",
+    "options": [
+      "Tranzaksiya kutilganidan ancha tez va muvaffaqiyatli o'tib ketadi",
+      "Sarflangan barcha pullar foydalanuvchiga ikki baravar qaytariladi",
+      "Butun boshli blokcheyn tarmog'i butkul to'xtaydi va ishlamay qoladi",
+      "Tranzaksiya bekor qilinadi, lekin sarflangan haq qaytarilmaydi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"Proof of Authority\" (Vakolat tasdig'i) konsensusi ko'proq qayerda qo'llaniladi?",
+    "options": [
+      "Umumjahon ochiq blokcheyn tarmoqlarida keng qo‘llaniladi",
+      "Tashkilotlararo yopiq va xususiy blokcheynlarda",
+      "Faqat mobil ilovalar va kichik o‘yin platformalarida qo‘llaniladi",
+      "Markazlashmagan va boshqaruvsiz ochiq blokcheyn tarmoqlarida ishlatiladi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Kriptografik \"to'qnashuv\" (collision) nima?",
+    "options": [
+      "Ikki kompyuterning bir vaqtda ulanishi holati",
+      "Ikki xil ma’lumotning xeshi bir xil bo‘lishi holati",
+      "Shaxsiy kalitning ochiq kalitga aylanishi holati",
+      "Tranzaksiyaning blok ichiga sig‘may qolishi holati"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "\"Soulbound\" (ruhiy bog'langan) tokenlar nima uchun ishlatiladi?",
+    "options": [
+      "O'tkazib bo'lmaydigan raqamli sertifikat yoki tokenlarni tekshirish uchun",
+      "Faqat pul o'tkazmalarini tezlatish emas, hujjatni tasdiqlash uchun",
+      "O'tkazib bo'lmaydigan shaxsiy guvohnoma yoki diplomlarni tasdiqlash uchun",
+      "O'tkazib bo'lmaydigan savdo tokenlari yoki aktivlarni boshqarish uchun"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "\"Ethereum Virtual Machine\" (EVM) ning vazifasi nima?",
+    "options": [
+      "Kriptovalyutalarni naqd pulga aylantirish vazifasini bajaradi.",
+      "Smart-kontraktlarni tarmoqdagi har bir tugunda bir xil bajaradi.",
+      "Blokcheyn uchun yangi rasm va dizaynlar yaratadi.",
+      "Internet provayderlari orasida ma’lumot taqsimlashni bajaradi."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Web3'dagi \"Oracle Problem\" (Orakul muammosi) nimani anglatadi?",
+    "options": [
+      "Orakul narxi juda qimmat bo‘lishini anglatadi",
+      "Tashqi ma’lumot noto‘g‘ri bo‘lishini anglatadi",
+      "Markazlashgan nuqta paydo bo‘lishini anglatadi",
+      "Ichki ma’lumot tashqariga chiqishini anglatadi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"Slashing\" (Kesish) mexanizmi blokcheynda nima uchun kerak?",
+    "options": [
+      "Foydalanuvchilarga mukofot tarqatish uchun kerak bo‘ladi",
+      "Bloklar hajmini kichraytirish uchun kerak bo‘ladi",
+      "Qoidani buzgan validatorlarning garovini yo‘qotish uchun kerak",
+      "Tranzaksiya vaqtini sun’iy qisqartirish uchun kerak bo‘ladi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Elliptik egri chiziqli kriptografiya (ECC) nima uchun blokcheynda afzal ko'riladi?",
+    "options": [
+      "Uzun kalitlar bilan yuqori xavfsizlik beradi",
+      "Qisqa kalitlar bilan yuqori xavfsizlik beradi",
+      "Rasm ma’lumotlari bilan ishlashga mo‘ljallangan",
+      "Faqat bank tizimlarida qo‘llaniladigan usul"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"DApp\" (markazsiz ilova) va oddiy mobil ilova o'rtasidagi asosiy farq nima?",
+    "options": [
+      "DApp faqat internet yo‘q joyda ishlaydigan oddiy ilova sifatida ko‘riladi",
+      "DApp ning dizayni har doim soddaroq bo‘lgan ilova sifatida ko‘riladi emas",
+      "Oddiy ilovalar blokcheynda saqlanadigan dastur sifatida ko‘riladi shaklda",
+      "DApp ning mantiqiy qismi smart-kontraktlarda, markazsiz tarmoqda ishlaydi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"Reentrancy attack\" (Qayta kirish hujumi) smart-kontraktlarda qanday amalga oshadi?",
+    "options": [
+      "Parolni ko‘p marta noto‘g‘ri kiritish orqali amalga oshadi, xolos.",
+      "Kontrakt tugamasdan qayta chaqirib pul yechish orqali amalga oshadi.",
+      "Protsessorni qizdirib yuborish orqali amalga oshadi, xolos.",
+      "Blokcheynni boshqa tarmoqqa ulab yuborish orqali amalga oshadi, xolos."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Web3 olamida \"DAO\" qanday qaror qabul qiladi?",
+    "options": [
+      "Faqat tizim asoschisi buyruq beradi",
+      "Qarorlar tasodifiy ravishda kompyuter tomonidan tanlanadi",
+      "Token egalari o'z ulushlariga mos ravishda ovoz berishadi",
+      "Har bir foydalanuvchi o'ziga alohida qoida belgilaydi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Blokcheynda \"Finality\" (yakuniylik) tushunchasi nimani anglatadi?",
+    "options": [
+      "Yuborilgan vaqtni ko‘rsatadigan yakuniy holat hisoblanadi",
+      "Blokcheyn uzunligini ko‘rsatadigan yakuniy holat hisoblanadi",
+      "Foydalanuvchi chiqishini ko‘rsatadigan yakuniy holat hisoblanadi",
+      "Tranzaksiyani o‘zgartirib bo‘lmaydigan yakuniy holat hisoblanadi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Asimmetrik kriptografiyada \"shaxsiy kalit\" (Private key) nima uchun xizmat qiladi?",
+    "options": [
+      "Ma’lumotni hamma o‘qishi uchun doimo ishlatiladi",
+      "Raqamli imzo va ochish uchun doimo ishlatiladi",
+      "Tarmoq tezligini boshqarish uchun doimo ishlatiladi",
+      "Hamyon manzillarini reklama qilish uchun doimo ishlatiladi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"Proof of Burn\" (Yo'q qilish tasdig'i) konsensusida blok yaratish huquqi qanday olinadi?",
+    "options": [
+      "Eng ko'p do'stlarini taklif qilish orqali",
+      "Ma'lum miqdordagi tangalarni qaytarib bo'lmaydigan manzilga yuborish orqali",
+      "Ma'lum miqdordagi tangalarni \"yo'q qilish\" orqali (virtual kon qurish)",
+      "Kompyuterni 24 soat davomida o'chirib qo'ymaslik orqali"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Web3'dagi \"Middleware\" (The Graph, Chainlink) tizimlari nima uchun kerak?",
+    "options": [
+      "Blokcheynni yangilash va ulash jarayonida doimiy ravishda ishlatiladi keng ko‘lamda.",
+      "Rasmlarni saqlash va ko‘rsatish jarayonida doimiy ravishda ishlatiladi keng ko‘lamda",
+      "Blokcheyn ma’lumotlarini qidirish va bog‘lash jarayonida doimiy ravishda ishlatiladi",
+      "Kriptovalyuta narxini oshirish va ko‘rsatish jarayonida doimiy ravishda ishlatiladi!"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "Smart-kontraktlardagi \"Self-destruct\" funksiyasi nima vazifani bajaradi?",
+    "options": [
+      "Kontraktni boshqa blokcheynga ko'chiradi",
+      "Foydalanuvchilarning pullarini muzlatib qo'yadi",
+      "Kontraktni o'chiradi va qolgan mablag'ni ko'rsatilgan manzilga yuboradi",
+      "Kontraktni blokcheyn kodi ro'yxatidan o'chirib, hisobni tozalaydi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"Layer 0\" (Nolinchi qatlam) blokcheynlarining vazifasi nima?",
+    "options": [
+      "Faqat o‘yinlar yaratish va ularni boshqarish imkonini beruvchi tizim hisoblanadi",
+      "Turli blokcheynlarni o‘zaro bog‘laydigan infratuzilma vazifasini bajaradi",
+      "Faqat foydalanuvchi interfeysini ta’minlaydigan dasturiy tizim hisoblanadi",
+      "Kriptovalyuta kursini belgilash va nazorat qilish vazifasini bajaradi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "Xesh-funksiyaning \"Avalanche effect\" (Qor ko'chkisi effekti) nima?",
+    "options": [
+      "Ma'lumot hajmi ortgani sayin xesh ham kattalashishi",
+      "Kirish ma'lumotining bir belgisi o'zgarsa, xeshning butunlay o'zgarib ketishi",
+      "Kichik o'zgarish natijaning tanib bo'lmas darajada o'zgarishiga olib kelishi",
+      "Blokcheyn tarmog'ining birdaniga sekinlashishi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"Governance token\" (Boshqaruv tokeni) egasi qanday huquqqa ega?",
+    "options": [
+      "Faqat tekin tranzaksiya qilish imkoniyatiga ega bo‘lish huquqiga ega",
+      "Loyihaning kelajagi va qoidalariga ovoz berish huquqiga ega",
+      "Boshqa foydalanuvchilarning pullarini bloklash imkoniga ega huquqqa ega",
+      "Tizimni istalgan vaqtda o‘chirib qo‘yish imkoniga ega huquqqa ega"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Web3 ekotizimida \"Interoperability\" (O'zaro muvofiqlik) nima?",
+    "options": [
+      "Blokcheynning faqat bitta kompyuterda ishlashi holatini anglatadi",
+      "Tarmoqning xavfsizlik darajasi yuqori bo‘lishini anglatadi",
+      "Turli blokcheynlarning bir-biri bilan ma'lumot va aktiv almasha olishi",
+      "Foydalanuvchining bir nechta hamyoni mavjud bo‘lishini anglatadi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "Konsensus algoritmidagi \"Liveness\" xususiyati nimani kafolatlaydi?",
+    "options": [
+      "Tizimning hech qachon buzilmasdan ishlashini kafolatlaydi",
+      "Tranzaksiyalar har doim bepul amalga oshirilishini kafolatlaydi",
+      "Tarmoq to‘xtamasdan yangi bloklar qo‘shilib borishini kafolatlaydi",
+      "Foydalanuvchilar sonining doimiy o‘sib borishini kafolatlaydi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "\"Zanjir ichidagi boshqaruv\" tizimining asosiy vazifasi nima?",
+    "options": [
+      "Foydalanuvchi parollarini markaziy serverda saqlash vazifasini bajaradi",
+      "Tarmoq ishtirokchilariga kunlik ish haqi to‘lash vazifasini bajaradi",
+      "Protokol o‘zgarishlarini kod darajasida ovoz berish orqali amalga oshiradi",
+      "Faqat yangi hamyon manzillarini tasdiqlash vazifasini bajaradi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"ZK-Rollups\" texnologiyasi blokcheyn tarmog'ini qanday kengaytiradi?",
+    "options": [
+      "Blok hajmini cheksiz kattalashtirish orqali kengaytirishni amalga oshiradi",
+      "Tranzaksiyalarni paketlab, yagona isbot bilan tasdiqlash orqali kengaytiradi",
+      "Barcha tugunlarni o‘chirib, bitta serverga tasdiqlab o‘tkazish orqali kengaytiradi",
+      "Har foydalanuvchiga alohida blokcheyn yaratish va tasdiqlash orqali kengaytiradi"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "question": "Blokcheynda \"MEV\" (Miner Extractable Value) tushunchasi nimani anglatadi?",
+    "options": [
+      "Blok ichidagi tranzaksiyalar tartibini o'zgartirish orqali olinadigan foyda",
+      "Maynerlar kompyuter quvvatini o‘lchovchi maxsus birlikni anglatadi",
+      "Tranzaksiyalarni faqat tungi vaqtda amalga oshirish rejimini anglatadi",
+      "Tarmoqdagi barcha tangalar umumiy bozor qiymat foydasini anglatadi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "\"Vaqtinchalik ****yo‘****qotish\" hodisasi qayerda yuz beradi?",
+    "options": [
+      "Markazlashgan birjalarda savdo jarayonida yuzaga kelishini anglatadi",
+      "Shaxsiy hamyondan pul o‘tkazish jarayonida yuzaga kelishini anglatadi",
+      "Likvidlik hovuzida aktiv narxlari o‘zgarishi jarayonida yuzaga keladi",
+      "Tarmoq vaqtincha to‘xtab qolishi jarayonida yuzaga kelishini anglatadi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "\"Vaqtinchalik ****yo‘****qotish\" hodisasi qayerda yuz beradi?",
+    "options": [
+      "Markazlashgan birjalarda savdo jarayonida yuzaga kelishini anglatadi",
+      "Shaxsiy hamyondan pul o‘tkazish jarayonida yuzaga kelishini anglatadi",
+      "Likvidlik hovuzida aktiv narxlari o‘zgarishi jarayonida yuzaga keladi",
+      "Tarmoq vaqtincha to‘xtab qolishi jarayonida yuzaga kelishini anglatadi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "\"Optimistic Rollups\" texnologiyasi tranzaksiyalarni qanday tasdiqlaydi?",
+    "options": [
+      "Tranzaksiyani hamma rad etmaguncha noto‘g‘ri deb hisoblab tasdiqlaydi",
+      "Faqat bitta ishonchli foydalanuvchi ruxsati bilan tasdiqlab boradi",
+      "Matematik masalani yechish orqali darhol tasdiqlab boradi",
+      "Tranzaksiyalarni to‘g‘ri deb hisoblab, shubhada fraud proof tekshiradi"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "question": "\"Liquidity Staking\" xizmatining an'anaviy stakingdan farqi nimada?",
+    "options": [
+      "Pulni bloklab qo‘yib, hech qanday foyda bermasdan saqlab turadi",
+      "Garov evaziga savdoda ishlatiladigan yangi hosilaviy token beradi",
+      "Faqat naqd pullar bilan ishlaydigan tizim sifatida foydalaniladi",
+      "Tranzaksiyalarni butunlay yashirin tarzda amalga oshirib boradi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "\"Flash Loans\" (Tezkor qarzlar) ning o'ziga xos xususiyati nima?",
+    "options": [
+      "Qarzni qaytarish uchun bir necha yil vaqt beriladigan tizim hisoblanadi",
+      "Qarz olish uchun pasport ma’lumotlari talab qilinadigan tizim hisoblanadi",
+      "Garovsiz olinib, bitta blok ichida qaytarilishi shart bo‘lgan tizim hisoblanadi",
+      "Faqat markaziy banklar tomonidan taqdim etiladigan tizim hisoblanadi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "question": "\"Slashing\" xavfini kamaytirish uchun validatorlar qanday usuldan foydalanadi?",
+    "options": [
+      "Internetni butunlay o'chirib qo'yish orqali",
+      "Maxsus \"Anti-slashing\" dasturlari va zaxira tugunlarni sozlash orqali",
+      "Tizim administratoriga qo'shimcha haq to'lash orqali",
+      "Faqatgina o'zlariga tegishli shaxsiy kompyuterdan foydalanish orqali"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "question": "\"Slippage\" (Narx sirpanishi) tushunchasi savdoda nimani anglatadi?",
+    "options": [
+      "Kompyuter sichqonchasining noto‘g‘ri ishlashi holatini bildiradi",
+      "Tranzaksiya vaqtida internet tezligining pasayishi holatini bildiradi",
+      "Buyurtma va tranzaksiya amalga oshgan haqiqiy narx orasida farqni",
+      "Birjaning foydalanuvchi hisobini bloklab qo‘yish holatini bildiradi"
+    ],
+    "correctIndex": 2
+  }
+]

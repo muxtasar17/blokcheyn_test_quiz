@@ -24,16 +24,6 @@ function Layout() {
               >
                 Natijalar
               </NavLink>
-              <NavLink
-                className={({ isActive }) =>
-                  `rounded-lg px-3 py-2 transition ${
-                    isActive ? "bg-brand-500 text-white" : "hover:bg-slate-200 dark:hover:bg-slate-800"
-                  }`
-                }
-                to="/admin"
-              >
-                Admin
-              </NavLink>
             </nav>
             <button
               className="rounded-lg border border-slate-300 px-3 py-2 text-sm font-semibold hover:bg-slate-200 dark:border-slate-700 dark:hover:bg-slate-800"

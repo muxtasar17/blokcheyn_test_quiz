@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "nodemon server.js",
     "start": "node server.js",
-    "seed": "node scripts/seedSampleQuestions.js"
+    "seed": "node scripts/seedSampleQuestions.js",
+    "analyze:docx": "node scripts/analyzeDocxAnswers.js",
+    "import:docx": "node scripts/importBlockchainDocx.js"
   },
   "keywords": [
     "quiz",

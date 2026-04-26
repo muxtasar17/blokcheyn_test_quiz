@@ -1,4 +1,5 @@
 const mammoth = require("mammoth");
+const { estimateCorrectIndex } = require("../utils/answerEstimator");
 
 const OPTION_PATTERN = /^([a-dA-D])[.)]\s*(.+)$/;
 
@@ -77,7 +78,7 @@ const parseDocxQuestions = async (buffer, rawAnswerKey) => {
 
   return items
     .map((item, index) => {
-      let correctIndex = 0;
+      let correctIndex = estimateCorrectIndex(item.question, item.options);
       if (answerKey?.[index]) {
         const letter = answerKey[index];
         correctIndex = "abcd".indexOf(letter);

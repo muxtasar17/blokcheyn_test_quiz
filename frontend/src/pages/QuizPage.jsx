@@ -9,8 +9,44 @@ import {
   saveLastResult,
   saveProgress
 } from "../utils/storage";
+import localQuestions from "../data/blockchainQuestions.json";
 
 const AUTO_NEXT_DELAY_MS = 250;
+
+const shuffleArray = (arr) => {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+};
+
+const shuffleOptions = (question) => {
+  const mapped = question.options.map((text, index) => ({ text, index }));
+  const shuffled = shuffleArray(mapped);
+  return {
+    ...question,
+    options: shuffled.map((item) => item.text),
+    correctIndex: shuffled.findIndex((item) => item.index === question.correctIndex)
+  };
+};
+
+const buildLocalQuiz = (requestedLimit) => {
+  const shuffledQuestions = shuffleArray(localQuestions).map((item, idx) => ({
+    _id: item._id || `local-${idx + 1}`,
+    question: item.question,
+    options: item.options,
+    correctIndex: item.correctIndex
+  }));
+
+  const limit =
+    requestedLimit === "all"
+      ? shuffledQuestions.length
+      : Math.max(1, Math.min(Number(requestedLimit) || shuffledQuestions.length, shuffledQuestions.length));
+
+  return shuffledQuestions.slice(0, limit).map((item) => shuffleOptions(item));
+};
 
 function QuizPage() {
   const { mode } = useParams();
@@ -50,7 +86,16 @@ function QuizPage() {
         setAnswers({});
         setElapsedSeconds(0);
       } catch (err) {
-        setError(err.response?.data?.message || "Quiz yuklanmadi.");
+        try {
+          const localQuiz = buildLocalQuiz(limit);
+          setQuestions(localQuiz);
+          setCurrentIndex(0);
+          setAnswers({});
+          setElapsedSeconds(0);
+          setError("");
+        } catch (localErr) {
+          setError(err.response?.data?.message || "Quiz yuklanmadi.");
+        }
       } finally {
         setLoading(false);
       }
@@ -152,13 +197,13 @@ function QuizPage() {
   if (!currentQuestion) {
     return (
       <div className="space-y-3 rounded-xl bg-white p-5 shadow-card dark:bg-slate-900">
-        <p>Hozircha savollar topilmadi. Admin paneldan qo'shing yoki import qiling.</p>
+        <p>Hozircha savollar topilmadi. Backendga DOCX import qilinganini tekshiring.</p>
         <button
           className="rounded-lg bg-brand-600 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-700"
-          onClick={() => navigate("/admin")}
+          onClick={() => navigate("/")}
           type="button"
         >
-          Admin panel
+          Bosh sahifa
         </button>
       </div>
     );
