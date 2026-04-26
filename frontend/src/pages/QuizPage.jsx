@@ -11,7 +11,7 @@ import {
 } from "../utils/storage";
 import localQuestions from "../data/blockchainQuestions.json";
 
-const AUTO_NEXT_DELAY_MS = 250;
+const AUTO_NEXT_DELAY_MS = 1400;
 
 const shuffleArray = (arr) => {
   const copy = [...arr];
@@ -57,6 +57,7 @@ function QuizPage() {
   const [questions, setQuestions] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState({});
+  const [feedback, setFeedback] = useState(null);
   const [elapsedSeconds, setElapsedSeconds] = useState(0);
 
   const limit = useMemo(() => {
@@ -75,6 +76,7 @@ function QuizPage() {
           setQuestions(saved.questions);
           setCurrentIndex(saved.currentIndex || 0);
           setAnswers(saved.answers || {});
+          setFeedback(null);
           setElapsedSeconds(saved.elapsedSeconds || 0);
           setLoading(false);
           return;
@@ -84,6 +86,7 @@ function QuizPage() {
         setQuestions(data.questions || []);
         setCurrentIndex(0);
         setAnswers({});
+        setFeedback(null);
         setElapsedSeconds(0);
       } catch (err) {
         try {
@@ -91,6 +94,7 @@ function QuizPage() {
           setQuestions(localQuiz);
           setCurrentIndex(0);
           setAnswers({});
+          setFeedback(null);
           setElapsedSeconds(0);
           setError("");
         } catch (localErr) {
@@ -116,6 +120,20 @@ function QuizPage() {
   }, [answers, currentIndex, elapsedSeconds, mode, questions]);
 
   const currentQuestion = questions[currentIndex];
+  const selectedIndex = currentQuestion ? answers[currentQuestion._id] : undefined;
+  const isSelectionLocked = Boolean(feedback && feedback.questionId === currentQuestion?._id);
+
+  const stats = useMemo(() => {
+    let correct = 0;
+    let wrong = 0;
+    questions.forEach((question) => {
+      const selected = answers[question._id];
+      if (selected === undefined) return;
+      if (selected === question.correctIndex) correct += 1;
+      else wrong += 1;
+    });
+    return { correct, wrong };
+  }, [answers, questions]);
 
   const finishQuiz = async (finalAnswers) => {
     const scored = questions.map((q) => {
@@ -160,10 +178,16 @@ function QuizPage() {
 
   const handleSelect = (optionIndex) => {
     if (!currentQuestion) return;
-    if (answers[currentQuestion._id] !== undefined) return;
+    if (isSelectionLocked || answers[currentQuestion._id] !== undefined) return;
 
     const updated = { ...answers, [currentQuestion._id]: optionIndex };
     setAnswers(updated);
+    setFeedback({
+      questionId: currentQuestion._id,
+      selectedIndex: optionIndex,
+      isCorrect: optionIndex === currentQuestion.correctIndex,
+      correctIndex: currentQuestion.correctIndex
+    });
 
     if (currentIndex + 1 >= questions.length) {
       setTimeout(() => finishQuiz(updated), AUTO_NEXT_DELAY_MS);
@@ -171,6 +195,7 @@ function QuizPage() {
     }
 
     setTimeout(() => {
+      setFeedback(null);
       setCurrentIndex((prev) => prev + 1);
     }, AUTO_NEXT_DELAY_MS);
   };
@@ -217,6 +242,14 @@ function QuizPage() {
           <span>Timer: {elapsedSeconds}s</span>
         </div>
         <ProgressBar current={currentIndex + 1} total={questions.length} />
+        <div className="mt-3 flex gap-2 text-xs font-bold">
+          <span className="rounded-full bg-emerald-100 px-3 py-1 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300">
+            To'g'ri: {stats.correct}
+          </span>
+          <span className="rounded-full bg-rose-100 px-3 py-1 text-rose-700 dark:bg-rose-900/40 dark:text-rose-300">
+            Noto'g'ri: {stats.wrong}
+          </span>
+        </div>
       </div>
 
       <article className="animate-rise rounded-2xl bg-white p-5 shadow-card dark:bg-slate-900 sm:p-7">
@@ -225,7 +258,16 @@ function QuizPage() {
           {currentQuestion.options.map((option, idx) => (
             <button
               key={`${currentQuestion._id}_${idx}`}
-              className="rounded-xl border border-slate-300 bg-slate-50 p-4 text-left text-sm font-semibold transition hover:border-brand-500 hover:bg-brand-50 dark:border-slate-700 dark:bg-slate-950 dark:hover:bg-slate-800"
+              className={`rounded-xl border p-4 text-left text-sm font-semibold transition ${
+                feedback?.questionId === currentQuestion._id
+                  ? idx === currentQuestion.correctIndex
+                    ? "border-emerald-500 bg-emerald-50 text-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-200"
+                    : idx === feedback.selectedIndex && !feedback.isCorrect
+                      ? "border-rose-500 bg-rose-50 text-rose-800 dark:bg-rose-900/30 dark:text-rose-200"
+                      : "border-slate-300 bg-slate-50 text-slate-500 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-300"
+                  : "border-slate-300 bg-slate-50 hover:border-brand-500 hover:bg-brand-50 dark:border-slate-700 dark:bg-slate-950 dark:hover:bg-slate-800"
+              }`}
+              disabled={isSelectionLocked}
               onClick={() => handleSelect(idx)}
               type="button"
             >
@@ -233,6 +275,18 @@ function QuizPage() {
             </button>
           ))}
         </div>
+        {feedback?.questionId === currentQuestion._id ? (
+          <div
+            className={`mt-4 rounded-xl border p-4 text-sm font-semibold ${
+              feedback.isCorrect
+                ? "border-emerald-300 bg-emerald-50 text-emerald-700 dark:border-emerald-800 dark:bg-emerald-900/30 dark:text-emerald-300"
+                : "border-rose-300 bg-rose-50 text-rose-700 dark:border-rose-800 dark:bg-rose-900/30 dark:text-rose-300"
+            }`}
+          >
+            {feedback.isCorrect ? "To'g'ri javob." : "Noto'g'ri javob."} To'g'ri javob:{" "}
+            <span className="font-extrabold">{currentQuestion.options[feedback.correctIndex]}</span>
+          </div>
+        ) : null}
       </article>
     </section>
   );
